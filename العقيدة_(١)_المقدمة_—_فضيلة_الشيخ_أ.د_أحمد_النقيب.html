@@ -1,0 +1,2838 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="artifact-type" content="narrative">
+  <meta name="design-style" content="terracotta">
+  <title>العقيدة (١) المقدمة — فضيلة الشيخ أ.د أحمد النقيب</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400;1,700&family=Cairo:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      color-scheme: light;
+
+      /* 1. Terracotta base tokens adapted to Calm Islamic Emerald, Burnished Gold & Warm Ivory */
+      --background: #f9f3eb;
+      --surface-container-low: #f3e9dc;
+      --surface-container: #ede0d0;
+      --surface-container-high: #e4d4c0;
+
+      /* Ink */
+      --on-surface: #211914;
+      --on-surface-variant: #54463d;
+
+      /* Borders */
+      --outline: #9e8a78;
+      --outline-variant: #dfd0be;
+      --arch-featured-border: #8faea4;
+      --badge-emerald-border: #9ec4b7;
+      --btn-secondary-border: #bda994;
+      --nav-backdrop: rgba(249, 243, 235, 0.94);
+
+      /* Accents: Deep Emerald Primary, Calm Burnished Gold Secondary, Terracotta Tertiary */
+      --primary: #16594b;
+      --on-primary: #faf6ef;
+      --primary-container: #e1efe9;
+      --on-primary-container: #0f3e34;
+
+      --secondary: #855d1d;
+      --secondary-container: #f4ebd8;
+      --on-secondary-container: #5e4112;
+
+      --tertiary: #a34321;
+      --tertiary-container: #f7e7df;
+      --on-tertiary-container: #732b12;
+
+      --error: #a62626;
+      --on-error: #faf6ef;
+      --error-container: #fae6e6;
+      --on-error-container: #6e1616;
+
+      --search-mark-bg: #f3d78a;
+      --search-mark-ink: #211914;
+      --search-mark-active: #16594b;
+      --search-mark-active-ink: #faf6ef;
+
+      /* Data series */
+      --data-1: #16594b;
+      --data-2: #855d1d;
+      --data-3: #a34321;
+      --data-4: #5e4112;
+      --data-context: #9e8a78;
+
+      /* Fonts */
+      --font-headline: 'Amiri', 'Cairo', serif;
+      --font-body: 'Cairo', sans-serif;
+      --font-label: 'Cairo', sans-serif;
+
+      /* Shape */
+      --rounded: 0.375rem;
+      --rounded-lg: 0.75rem;
+      --rounded-arch: 28px 28px 6px 6px;
+      --rounded-full: 9999px;
+
+      /* Style effects */
+      --soft-shadow: 0 4px 18px rgb(33 25 20 / 0.05);
+      --soft-shadow-raised: 0 8px 28px rgb(33 25 20 / 0.09);
+      --warm-hairline: 1px solid var(--outline-variant);
+      --brass-gradient: linear-gradient(90deg, #d8c3b0, #a67c37, #d8c3b0);
+
+      /* 3. Shared Foundation Tokens */
+      --positive: #16594b;
+      --warning: #8f5614;
+      --focus: #16594b;
+
+      /* Narrative Type Scale */
+      --display-size: clamp(2.15rem, 1.35rem + 2.8vw, 3.35rem);
+      --headline-size: clamp(1.5rem, 1.15rem + 1.4vw, 2.15rem);
+      --subhead-size: clamp(1.15rem, 1.02rem + 0.5vw, 1.4rem);
+      --body-size: clamp(1rem, 0.96rem + 0.22vw, 1.125rem);
+      --label-size: clamp(0.75rem, 0.73rem + 0.12vw, 0.85rem);
+
+      /* Spacing Scale */
+      --space-xs: 0.25rem;
+      --space-sm: 0.5rem;
+      --space-md: 1rem;
+      --space-lg: 1.5rem;
+      --space-xl: 2.5rem;
+      --space-2xl: 4rem;
+      --space-3xl: 6rem;
+
+      /* Motion */
+      --ease-out: cubic-bezier(0.16, 1, 0.3, 1);
+      --ease-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+      --dur-micro: 120ms;
+      --dur-short: 220ms;
+      --dur-long: 420ms;
+
+      /* Print tokens */
+      --print-bg: #ffffff;
+      --print-ink: #111111;
+      --print-border: #cccccc;
+    }
+
+    [data-theme="dark"] {
+      color-scheme: dark;
+
+      --background: #141917;
+      --surface-container-low: #1c2421;
+      --surface-container: #242e2a;
+      --surface-container-high: #2d3934;
+
+      --on-surface: #f3ece1;
+      --on-surface-variant: #c7bfb2;
+
+      --outline: #6e7d75;
+      --outline-variant: #35423c;
+      --arch-featured-border: #3d7566;
+      --badge-emerald-border: #3b6f61;
+      --btn-secondary-border: #55665d;
+      --nav-backdrop: rgba(20, 25, 23, 0.94);
+
+      --primary: #5ec2aa;
+      --on-primary: #0f1f1b;
+      --primary-container: #1b3d35;
+      --on-primary-container: #bfece0;
+
+      --secondary: #d4aa5b;
+      --secondary-container: #332a18;
+      --on-secondary-container: #f2d8a2;
+
+      --tertiary: #e0825f;
+      --tertiary-container: #3d231a;
+      --on-tertiary-container: #f7cbba;
+
+      --error: #e57373;
+      --on-error: #210c0c;
+      --error-container: #3d1d1d;
+      --on-error-container: #f9caca;
+
+      --search-mark-bg: #d4aa5b;
+      --search-mark-ink: #141917;
+      --search-mark-active: #5ec2aa;
+      --search-mark-active-ink: #0f1f1b;
+
+      --soft-shadow: 0 4px 18px rgb(0 0 0 / 0.25);
+      --soft-shadow-raised: 0 8px 28px rgb(0 0 0 / 0.35);
+      --brass-gradient: linear-gradient(90deg, #35423c, #d4aa5b, #35423c);
+
+      --positive: #5ec2aa;
+      --warning: #e0a952;
+      --focus: #5ec2aa;
+    }
+
+    /* Base Reset */
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body {
+      overflow-x: clip;
+      margin: 0;
+      padding: 0;
+      scroll-behavior: smooth;
+    }
+    header { position: static !important; }
+
+    body {
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-family: var(--font-body);
+      font-size: var(--body-size);
+      line-height: 1.75;
+      letter-spacing: 0;
+      transition: background-color var(--dur-short) var(--ease-in-out), color var(--dur-short) var(--ease-in-out);
+    }
+
+    button, input, select, textarea {
+      font-family: inherit;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: var(--primary);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 4px;
+    }
+
+    :focus-visible {
+      outline: 3px solid var(--focus);
+      outline-offset: 2px;
+    }
+
+    .sr-only {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      padding: 0;
+      margin: -1px;
+      overflow: hidden;
+      clip: rect(0, 0, 0, 0);
+      white-space: nowrap;
+      border: 0;
+    }
+
+    /* Reading Progress Indicator */
+    .progress-track {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 4px;
+      background-color: var(--surface-container);
+      z-index: 60;
+      pointer-events: none;
+    }
+    .progress-fill {
+      height: 100%;
+      width: 0%;
+      background: var(--primary);
+      transition: width var(--dur-micro) linear;
+    }
+
+    /* Sticky Navbar (using <nav>, keeping <header> static per base reset) */
+    .sticky-nav {
+      position: sticky;
+      top: 4px;
+      z-index: 50;
+      background-color: var(--nav-backdrop);
+      backdrop-filter: blur(10px);
+      border-bottom: var(--warm-hairline);
+      padding-block: var(--space-sm);
+      padding-inline: var(--space-lg);
+    }
+
+    .nav-inner {
+      max-width: 1200px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      flex-wrap: wrap;
+    }
+
+    .nav-brand {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--subhead-size);
+      color: var(--primary);
+      white-space: nowrap;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--space-xs);
+      flex-wrap: wrap;
+      list-style: none;
+      margin: 0;
+      padding: 0;
+    }
+
+    .nav-links a {
+      display: inline-flex;
+      align-items: center;
+      min-height: 44px;
+      padding-inline: var(--space-sm);
+      border-radius: var(--rounded);
+      color: var(--on-surface-variant);
+      text-decoration: none;
+      font-size: var(--label-size);
+      font-weight: 600;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+
+    .nav-links a:hover,
+    .nav-links a.active-link {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--space-sm);
+    }
+
+    .icon-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-xs);
+      min-height: 44px;
+      min-width: 44px;
+      padding-inline: var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--btn-secondary-border);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .icon-btn:hover {
+      background-color: var(--surface-container);
+      box-shadow: var(--soft-shadow);
+    }
+
+    /* Main Container */
+    .page-grid {
+      display: grid;
+      gap: var(--space-2xl);
+      padding: var(--space-lg);
+      max-width: 1200px;
+      margin: 0 auto;
+      overflow: hidden;
+    }
+    .page-grid * { min-width: 0; }
+
+    /* Hero Header */
+    .hero-header {
+      padding-block: var(--space-xl) var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .hero-top-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .badge-emerald {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      border: 1px solid var(--badge-emerald-border);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+
+    .badge-gold {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background-color: var(--secondary-container);
+      color: var(--on-secondary-container);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+
+    .badge-warn {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--space-xs);
+      background-color: var(--tertiary-container);
+      color: var(--on-tertiary-container);
+      border: 1px solid var(--outline-variant);
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+
+    .hero-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--display-size);
+      line-height: 1.25;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .hero-title em {
+      font-style: normal;
+      color: var(--primary);
+    }
+
+    .hero-lede {
+      font-size: var(--subhead-size);
+      color: var(--on-surface-variant);
+      max-width: 68ch;
+      margin: 0;
+      line-height: 1.75;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-md);
+      align-items: center;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--primary);
+      background-color: var(--primary);
+      color: var(--on-primary);
+      font-weight: 700;
+      font-size: var(--body-size);
+      text-decoration: none;
+      cursor: pointer;
+      transition: transform var(--dur-micro) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .btn-primary:hover {
+      box-shadow: var(--soft-shadow-raised);
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--space-sm);
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-lg);
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--btn-secondary-border);
+      background-color: transparent;
+      color: var(--on-surface);
+      font-weight: 600;
+      font-size: var(--body-size);
+      text-decoration: none;
+      cursor: pointer;
+      transition: background-color var(--dur-short) var(--ease-out);
+    }
+
+    .btn-secondary:hover {
+      background-color: var(--surface-container-low);
+    }
+
+    /* Brass Diamond Ornamental Rule */
+    .ornament-rule {
+      display: flex;
+      align-items: center;
+      gap: var(--space-md);
+      margin-block: var(--space-sm);
+      color: var(--secondary);
+      font-family: var(--font-label);
+      font-size: var(--label-size);
+      font-weight: 700;
+    }
+    .ornament-rule::before,
+    .ornament-rule::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: var(--brass-gradient);
+    }
+
+    /* Arch Cards Row */
+    .arch-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .arch-card {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-lg) var(--space-md) var(--space-md);
+      text-align: center;
+      box-shadow: var(--soft-shadow);
+      display: grid;
+      gap: var(--space-xs);
+      align-content: start;
+      transition: transform var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .arch-card:hover {
+      transform: translateY(-2px);
+      box-shadow: var(--soft-shadow-raised);
+    }
+
+    .arch-card.is-featured {
+      background-color: var(--primary-container);
+      border-color: var(--arch-featured-border);
+    }
+
+    .arch-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface-variant);
+    }
+
+    .arch-value {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 700;
+      color: var(--primary);
+      line-height: 1.2;
+    }
+
+    .arch-caption {
+      font-size: var(--label-size);
+      color: var(--secondary);
+      font-weight: 600;
+    }
+
+    /* Instant Search Toolbar */
+    .search-panel {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .search-label {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--on-surface);
+    }
+
+    .search-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: end;
+      gap: var(--space-sm);
+    }
+
+    .search-input-wrap {
+      flex: 1 1 260px;
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .text-input {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background-color: var(--background);
+      color: var(--on-surface);
+      font-size: var(--body-size);
+    }
+
+    .text-input:focus {
+      outline: 2px solid var(--primary);
+      border-color: var(--primary);
+    }
+
+    .search-status {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      min-height: 1.4em;
+    }
+
+    mark.search-hit {
+      background-color: var(--search-mark-bg);
+      color: var(--search-mark-ink);
+      padding-inline: 2px;
+      border-radius: 2px;
+    }
+
+    mark.search-hit.is-current {
+      background-color: var(--search-mark-active);
+      color: var(--search-mark-active-ink);
+      font-weight: 700;
+    }
+
+    /* Lecture Sections */
+    .lecture-section {
+      display: grid;
+      gap: var(--space-lg);
+      scroll-margin-top: 5.5rem;
+    }
+
+    .section-header {
+      border-bottom: var(--warm-hairline);
+      padding-bottom: var(--space-md);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .section-kicker {
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--secondary);
+    }
+
+    .section-title {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      font-size: var(--headline-size);
+      line-height: 1.3;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .section-title em {
+      font-style: normal;
+      color: var(--primary);
+    }
+
+    .section-intro {
+      color: var(--on-surface-variant);
+      max-width: 68ch;
+      margin: 0;
+    }
+
+    /* Standard Grids and Panels */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .split-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: var(--space-lg);
+    }
+
+    .surface-card {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      box-shadow: var(--soft-shadow);
+      display: grid;
+      gap: var(--space-md);
+      align-content: start;
+    }
+
+    .surface-card.tonal-band {
+      background-color: var(--surface-container);
+    }
+
+    .surface-card.emerald-tint {
+      background-color: var(--primary-container);
+      border-color: var(--badge-emerald-border);
+    }
+
+    .surface-card.warn-tint {
+      background-color: var(--tertiary-container);
+      border-color: var(--outline-variant);
+    }
+
+    .card-title {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      color: var(--on-surface);
+      margin: 0;
+      line-height: 1.35;
+    }
+
+    .prose-text {
+      max-width: 65ch;
+      margin: 0;
+      color: var(--on-surface);
+    }
+
+    .muted-text {
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    .styled-list {
+      margin: 0;
+      padding-inline-start: var(--space-lg);
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    /* Quote / Scriptural Callout */
+    .quote-box {
+      background-color: var(--background);
+      border-inline-start: 4px solid var(--secondary);
+      border-radius: var(--rounded);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .quote-box.emerald-border {
+      border-inline-start-color: var(--primary);
+    }
+
+    .quote-box.warn-border {
+      border-inline-start-color: var(--tertiary);
+    }
+
+    .quran-verse {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      color: var(--primary);
+      font-weight: 700;
+      line-height: 1.8;
+    }
+
+    .hadith-text {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      color: var(--on-surface);
+      font-weight: 700;
+      line-height: 1.7;
+    }
+
+    /* Interactive Card Toggle Details */
+    .detail-toggle-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background-color: var(--background);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: var(--label-size);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .detail-toggle-btn:hover {
+      background-color: var(--primary-container);
+    }
+
+    .detail-drawer {
+      display: none;
+      padding-top: var(--space-sm);
+      border-top: var(--warm-hairline);
+      gap: var(--space-sm);
+    }
+
+    .detail-drawer.is-open {
+      display: grid;
+    }
+
+    /* Interactive 3-Stage Heart Diagram */
+    .stages-wrapper {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .stages-track {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: var(--space-md);
+    }
+
+    .stage-step-btn {
+      display: grid;
+      gap: var(--space-xs);
+      text-align: right;
+      min-height: 44px;
+      padding: var(--space-md);
+      border-radius: var(--rounded-arch);
+      border: 1px solid var(--outline-variant);
+      background-color: var(--background);
+      color: var(--on-surface);
+      cursor: pointer;
+      transition: background-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out), border-color var(--dur-short) var(--ease-out);
+    }
+
+    .stage-step-btn:hover {
+      box-shadow: var(--soft-shadow);
+    }
+
+    .stage-step-btn.is-active {
+      background-color: var(--primary-container);
+      border-color: var(--primary);
+      box-shadow: var(--soft-shadow-raised);
+    }
+
+    .stage-num {
+      font-family: var(--font-headline);
+      font-size: var(--headline-size);
+      font-weight: 700;
+      color: var(--secondary);
+      line-height: 1.1;
+    }
+
+    .stage-name {
+      font-family: var(--font-headline);
+      font-size: var(--subhead-size);
+      font-weight: 700;
+      color: var(--primary);
+    }
+
+    .stage-detail-panel {
+      background-color: var(--background);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    /* Filter Chips & Accordions (Sources Matrix) */
+    .filter-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .filter-btn {
+      min-height: 44px;
+      padding: var(--space-xs) var(--space-md);
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--btn-secondary-border);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 600;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), color var(--dur-micro) var(--ease-out);
+    }
+
+    .filter-btn:hover {
+      background-color: var(--surface-container);
+    }
+
+    .filter-btn.is-active {
+      background-color: var(--primary);
+      border-color: var(--primary);
+      color: var(--on-primary);
+    }
+
+    .accordion-list {
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .accordion-item {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      overflow: hidden;
+      box-shadow: var(--soft-shadow);
+    }
+
+    .accordion-item.is-hidden {
+      display: none;
+    }
+
+    .accordion-trigger {
+      width: 100%;
+      min-height: 52px;
+      padding: var(--space-md) var(--space-lg);
+      background-color: transparent;
+      border: none;
+      color: var(--on-surface);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+      text-align: right;
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out);
+    }
+
+    .accordion-trigger:hover {
+      background-color: var(--surface-container);
+    }
+
+    .accordion-head-meta {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: var(--space-sm);
+    }
+
+    .accordion-body {
+      display: none;
+      padding: var(--space-md) var(--space-lg) var(--space-lg);
+      border-top: var(--warm-hairline);
+      background-color: var(--background);
+      gap: var(--space-md);
+    }
+
+    .accordion-item.is-open .accordion-body {
+      display: grid;
+    }
+
+    .chevron-icon {
+      flex-shrink: 0;
+      transition: transform var(--dur-short) var(--ease-out);
+    }
+
+    .accordion-item.is-open .chevron-icon {
+      transform: rotate(180deg);
+    }
+
+    /* Data Table */
+    .table-wrap {
+      overflow-x: auto;
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      background-color: var(--surface-container-low);
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: right;
+    }
+
+    th {
+      background-color: var(--surface-container);
+      color: var(--on-surface);
+      font-size: var(--label-size);
+      font-weight: 700;
+      padding: var(--space-md);
+      border-bottom: var(--warm-hairline);
+    }
+
+    td {
+      padding: var(--space-md);
+      border-bottom: var(--warm-hairline);
+      vertical-align: top;
+    }
+
+    tr:last-child td {
+      border-bottom: none;
+    }
+
+    /* Biography Timeline */
+    .timeline {
+      display: grid;
+      gap: var(--space-md);
+      border-inline-start: 2px solid var(--secondary);
+      padding-inline-start: var(--space-lg);
+      margin-inline-start: var(--space-sm);
+    }
+
+    .timeline-node {
+      position: relative;
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    .timeline-year {
+      font-family: var(--font-headline);
+      font-weight: 700;
+      color: var(--secondary);
+      font-size: var(--subhead-size);
+    }
+
+    /* Interactive Scholar Network */
+    .network-panel {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .network-grid {
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+      gap: var(--space-lg);
+      align-items: start;
+    }
+
+    .network-col {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .network-center {
+      background-color: var(--primary-container);
+      border: 2px solid var(--primary);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-lg);
+      text-align: center;
+      display: grid;
+      gap: var(--space-xs);
+      align-self: center;
+    }
+
+    .scholar-node-btn {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background-color: var(--background);
+      color: var(--on-surface);
+      text-align: right;
+      cursor: pointer;
+      display: grid;
+      gap: 2px;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+
+    .scholar-node-btn:hover,
+    .scholar-node-btn.is-selected {
+      background-color: var(--primary-container);
+      border-color: var(--primary);
+    }
+
+    .scholar-inspector {
+      background-color: var(--background);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-md) var(--space-lg);
+      display: grid;
+      gap: var(--space-xs);
+    }
+
+    /* Isnad Chain Visual */
+    .isnad-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+      gap: var(--space-lg);
+    }
+
+    .isnad-step {
+      display: flex;
+      gap: var(--space-sm);
+      align-items: baseline;
+      padding-block: var(--space-xs);
+      border-bottom: var(--warm-hairline);
+    }
+
+    .isnad-step:last-child {
+      border-bottom: none;
+    }
+
+    .isnad-tag {
+      flex-shrink: 0;
+      font-size: var(--label-size);
+      font-weight: 700;
+      color: var(--secondary);
+      background-color: var(--secondary-container);
+      padding: 2px var(--space-sm);
+      border-radius: var(--rounded);
+    }
+
+    /* Flashcards & Quiz */
+    .flashcard-box {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .flashcard-stage {
+      min-height: 200px;
+      background-color: var(--background);
+      border: 2px solid var(--outline-variant);
+      border-radius: var(--rounded-arch);
+      padding: var(--space-xl) var(--space-lg);
+      display: grid;
+      place-items: center;
+      text-align: center;
+      cursor: pointer;
+      gap: var(--space-sm);
+      transition: border-color var(--dur-short) var(--ease-out), box-shadow var(--dur-short) var(--ease-out);
+    }
+
+    .flashcard-stage:hover {
+      border-color: var(--primary);
+      box-shadow: var(--soft-shadow-raised);
+    }
+
+    .flashcard-controls {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-sm);
+    }
+
+    .quiz-panel {
+      background-color: var(--surface-container-low);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-lg);
+    }
+
+    .quiz-question-card {
+      background-color: var(--background);
+      border: var(--warm-hairline);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .quiz-options {
+      display: grid;
+      gap: var(--space-sm);
+    }
+
+    .quiz-option-btn {
+      width: 100%;
+      min-height: 44px;
+      padding: var(--space-sm) var(--space-md);
+      border-radius: var(--rounded);
+      border: 1px solid var(--outline-variant);
+      background-color: var(--surface-container-low);
+      color: var(--on-surface);
+      text-align: right;
+      font-size: var(--body-size);
+      cursor: pointer;
+      transition: background-color var(--dur-micro) var(--ease-out), border-color var(--dur-micro) var(--ease-out);
+    }
+
+    .quiz-option-btn:hover:not(:disabled) {
+      background-color: var(--surface-container);
+      border-color: var(--primary);
+    }
+
+    .quiz-option-btn.is-correct {
+      background-color: var(--primary-container);
+      border-color: var(--primary);
+      color: var(--on-primary-container);
+      font-weight: 700;
+    }
+
+    .quiz-option-btn.is-wrong {
+      background-color: var(--error-container);
+      border-color: var(--error);
+      color: var(--on-error-container);
+    }
+
+    .quiz-feedback {
+      display: none;
+      padding: var(--space-md);
+      border-radius: var(--rounded);
+      font-size: var(--label-size);
+      line-height: 1.7;
+    }
+
+    .quiz-feedback.is-visible {
+      display: block;
+    }
+
+    .quiz-feedback.is-correct {
+      background-color: var(--primary-container);
+      color: var(--on-primary-container);
+      border: 1px solid var(--badge-emerald-border);
+    }
+
+    .quiz-feedback.is-wrong {
+      background-color: var(--error-container);
+      color: var(--on-error-container);
+      border: 1px solid var(--error);
+    }
+
+    .quiz-summary {
+      background-color: var(--primary-container);
+      border: 1px solid var(--badge-emerald-border);
+      border-radius: var(--rounded-lg);
+      padding: var(--space-lg);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--space-md);
+    }
+
+    /* Footer */
+    .lecture-footer {
+      border-top: var(--warm-hairline);
+      padding-top: var(--space-xl);
+      padding-bottom: var(--space-2xl);
+      display: grid;
+      gap: var(--space-md);
+    }
+
+    .source-note {
+      font-size: var(--label-size);
+      color: var(--on-surface-variant);
+      margin: 0;
+    }
+
+    /* Scroll reveal animation */
+    .reveal-on-scroll {
+      opacity: 0;
+      transform: translateY(8px);
+      transition: opacity var(--dur-long) var(--ease-out), transform var(--dur-long) var(--ease-out);
+    }
+    .reveal-on-scroll.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* Responsive Breakpoints */
+    @media (max-width: 900px) {
+      .network-grid {
+        grid-template-columns: 1fr;
+      }
+      .split-grid {
+        grid-template-columns: 1fr;
+      }
+      .stages-track {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (max-width: 640px) {
+      .page-grid {
+        padding: var(--space-md);
+        gap: var(--space-xl);
+      }
+      .sticky-nav {
+        padding-inline: var(--space-md);
+      }
+      .nav-links {
+        display: none;
+      }
+      .arch-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+      .reveal-on-scroll {
+        opacity: 1;
+        transform: none;
+      }
+    }
+
+    /* Clean Academic Print Stylesheet */
+    @media print {
+      body {
+        background-color: var(--print-bg);
+        color: var(--print-ink);
+        font-size: 11pt;
+        line-height: 1.6;
+      }
+      .progress-track,
+      .sticky-nav,
+      .search-panel,
+      .hero-actions,
+      .filter-row,
+      .detail-toggle-btn,
+      .flashcard-box,
+      .quiz-panel,
+      .nav-actions {
+        display: none !important;
+      }
+      .page-grid {
+        max-width: 100%;
+        padding: 0;
+        gap: var(--space-lg);
+      }
+      .surface-card,
+      .arch-card,
+      .accordion-item,
+      .timeline-node,
+      .network-panel {
+        background-color: var(--print-bg) !important;
+        color: var(--print-ink) !important;
+        border: 1px solid var(--print-border) !important;
+        box-shadow: none !important;
+        break-inside: avoid;
+      }
+      .accordion-item.is-hidden {
+        display: block !important;
+      }
+      .accordion-body,
+      .detail-drawer {
+        display: grid !important;
+      }
+      .reveal-on-scroll {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Reading Progress Bar -->
+  <div class="progress-track" aria-hidden="true">
+    <div class="progress-fill" id="progress-fill"></div>
+  </div>
+
+  <!-- Sticky Navigation Bar -->
+  <nav class="sticky-nav" aria-label="التنقل السريع بين محاور المحاضرة">
+    <div class="nav-inner">
+      <div class="nav-brand">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"></path>
+          <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"></path>
+        </svg>
+        <span>العقيدة (١) · المقدمة</span>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#section-concept" data-nav="section-concept">مفهوم الاعتقاد</a></li>
+        <li><a href="#section-sources" data-nav="section-sources">مصادر العقيدة</a></li>
+        <li><a href="#section-sabuni" data-nav="section-sabuni">الإمام الصابوني</a></li>
+        <li><a href="#section-isnad" data-nav="section-isnad">الإسناد والزيارة</a></li>
+        <li><a href="#section-methodology" data-nav="section-methodology">عُدّة طالب العلم</a></li>
+        <li><a href="#section-quiz" data-nav="section-quiz">الاختبار</a></li>
+      </ul>
+
+      <div class="nav-actions">
+        <button type="button" class="icon-btn" id="theme-toggle-btn" onclick="toggleTheme()" aria-label="تبديل الوضع النهاري والليلي">
+          <svg id="theme-icon-sun" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" style="display:none;">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg id="theme-icon-moon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span id="theme-toggle-label">الوضع الليلي</span>
+        </button>
+
+        <button type="button" class="icon-btn" onclick="printLecture()" aria-label="طباعة المذكرة أو حفظها بصيغة PDF">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <polyline points="6 9 6 2 18 2 18 9"></polyline>
+            <path d="M6 18H4a2 2 0 0 1-2-2v-5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2"></path>
+            <rect x="6" y="14" width="12" height="8"></rect>
+          </svg>
+          <span>طباعة / PDF</span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <main class="page-grid" id="lecture-content">
+
+    <!-- Hero Section -->
+    <header class="hero-header">
+      <div class="hero-top-meta">
+        <span class="badge-emerald">الدرس الأول · التأصيل المنهجي والمدخل العقدي</span>
+        <span class="badge-gold">فضيلة الشيخ أ.د أحمد النقيب</span>
+      </div>
+
+      <h1 class="hero-title">
+        العقيدة — المقدمة: <em>حقيقة الاعتقاد، ومصادره، وترجمة الإمام الصابوني</em>
+      </h1>
+
+      <p class="hero-lede">
+        مدخل علمي تأصيلي يشرح الدلالة اللغوية والقلبية لمفهوم الاعتقاد، ومراتب التلقي والحجية عند أهل السنة، وطبيعة التدوين العقدي، مع ترجمة موثقة لشيخ الإسلام أبي عثمان إسماعيل بن عبد الرحمن الصابوني، وقراءة في إسناد رسالته «اعتقاد أصحاب الحديث» ومطلعها، وبيان عُدّة طالب العلم وآفات الطلب.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#section-concept" class="btn-primary">ابدأ التصفح المنهجي</a>
+        <a href="#section-quiz" class="btn-secondary">الاختبار التفاعلي السريع</a>
+        <button type="button" class="btn-secondary" onclick="printLecture()">طباعة المذكرة العلمية</button>
+      </div>
+
+      <div class="ornament-rule" aria-hidden="true">◆ مَعَالِمُ المَجْلِسِ العِلْمِيّ ◆</div>
+
+      <div class="arch-grid">
+        <div class="arch-card is-featured">
+          <span class="arch-label">مراتب الاعتقاد في القلب</span>
+          <span class="arch-value">٣ مراتب</span>
+          <span class="arch-caption">العلم ← المحبة ← الاستمساك والرسوخ</span>
+        </div>
+        <div class="arch-card">
+          <span class="arch-label">أصول التلقي العقدي</span>
+          <span class="arch-value">٤ مصادر</span>
+          <span class="arch-caption">الكتاب، السنة، الإجماع، الآثار الثابتة</span>
+        </div>
+        <div class="arch-card">
+          <span class="arch-label">عمر الإمام الصابوني</span>
+          <span class="arch-value">٧٧ عاماً</span>
+          <span class="arch-caption"><bdi dir="ltr">373هـ – 449هـ</bdi> · نيسابور</span>
+        </div>
+        <div class="arch-card">
+          <span class="arch-label">عُدّة طالب العلم</span>
+          <span class="arch-value">٣ ركائز</span>
+          <span class="arch-caption">الكسب الحلال، الأدب، العبادة الواسعة</span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Instant Internal Search Toolbar -->
+    <section class="search-panel" aria-label="البحث الفوري داخل نصوص المحاضرة">
+      <label class="search-label" for="search-input">البحث الفوري داخل نصوص المحاضرة والشواهد والأعلام</label>
+      <div class="search-controls">
+        <div class="search-input-wrap">
+          <input
+            type="search"
+            id="search-input"
+            class="text-input"
+            placeholder="اكتب كلمة أو اسم علم مثل: أبي قتادة، الإجماع، البيهقي، الساعات، دق الطبول..."
+            oninput="handleSearchInput(this.value)"
+          >
+        </div>
+        <button type="button" class="btn-secondary" id="search-prev-btn" onclick="navigateSearchMatch(-1)" disabled>السابق</button>
+        <button type="button" class="btn-secondary" id="search-next-btn" onclick="navigateSearchMatch(1)" disabled>التالي</button>
+        <button type="button" class="btn-secondary" onclick="clearSearch()">مسح البحث</button>
+      </div>
+      <div class="search-status" id="search-status" aria-live="polite">أدخل عبارة للبحث في جميع أقسام المذكرة، وسيتم تظليل النتائج وفتح المطويات تلقائياً.</div>
+    </section>
+
+    <!-- SECTION 1: Concept of Aqidah -->
+    <section class="lecture-section reveal-on-scroll" id="section-concept">
+      <div class="section-header">
+        <span class="section-kicker">المحور الأول · التأصيل اللغوي والقلبي</span>
+        <h2 class="section-title">الاعتقاد في اللغة هو <em>الصلابة والاتخاذ</em>، وفي القلب علمٌ ثم محبةٌ ثم رسوخ</h2>
+        <p class="section-intro">
+          «الاعتقاد» مصدر من الفعل «اعتَقَد» (فاعتقد اعتقاداً)، ويدور معناه اللغوي على ركيزتين: الشدة والصلابة والغلظ والمتانة والاستمساك من جهة، والاتخاذ من جهة أخرى.
+        </p>
+      </div>
+
+      <!-- Linguistic Witness Cards -->
+      <div class="card-grid">
+        <article class="surface-card">
+          <span class="badge-gold">الشاهد الأول · نضج الثمرة</span>
+          <h3 class="card-title">اعتقد النوى: علاقة النضج بالصلابة</h3>
+          <p class="prose-text">
+            يُقال «اعتقد الشيءُ» إذا صَلُب واشتد، وغلُظ واشتد. ومنه نوى البَلَحة؛ ففي بدايتها وهي لا تزال خضراء تفتحها فتجد نواتها كالشعرة الرقيقة، وكلما نضجت البَلَحة صلُبت النواة.
+          </p>
+          <button type="button" class="detail-toggle-btn" onclick="toggleDrawer(this)" aria-expanded="false">
+            <span>الخلاصة اللغوية للشاهد</span>
+            <span>+</span>
+          </button>
+          <div class="detail-drawer">
+            <p class="muted-text">هناك علاقة طردية بين نضج الثمرة وبين صلابة النواة؛ فكذلك الإيمان والعلم كلما نضجا في القلب صلُب الاعتقاد واشتد.</p>
+          </div>
+        </article>
+
+        <article class="surface-card">
+          <span class="badge-gold">الشاهد الثاني · قوام العسل</span>
+          <h3 class="card-title">اعتقد العسل: الغِلَظ والثبات</h3>
+          <p class="prose-text">
+            العسل القاصر المغشوش الخفيف يسيل إذا قلبت برطمانه كماء الحنفية، فلا يُقال فيه «اعتقد». أما العسل القوي الشديد الغليظ القوام، فتقلب برطمانه فلا ينقلب لشدة قوامه وغلظه؛ وعندئذٍ يُقال: «اعتقد العسل».
+          </p>
+          <button type="button" class="detail-toggle-btn" onclick="toggleDrawer(this)" aria-expanded="false">
+            <span>دلالة هذا الشاهد</span>
+            <span>+</span>
+          </button>
+          <div class="detail-drawer">
+            <p class="muted-text">الاعتقاد الحق لا يتزحزح ولا يسيل أمام الشبهات العارضة، بل يتمتع بشدة القوام ومتانة الثبات.</p>
+          </div>
+        </article>
+
+        <article class="surface-card">
+          <span class="badge-emerald">الشاهد الثالث · حديث أبي قتادة</span>
+          <h3 class="card-title">الاتخاذ والاستمساك: السَّلَب والبستان</h3>
+          <p class="prose-text">
+            يُقال: «اعتقد فلانٌ أخاً له في الله» أي اتخذه. ومن شواهده حديث أبي قتادة الذي أخرجه البخاري وأحمد — واللفظ المقصود لفظ الإمام أحمد في «المسند» — عندما قاتل رجلاً من المشركين فقتله وأخذ سَلَبه، فاشترى به مَخْرَفاً (بستاناً)، وقال:
+          </p>
+          <div class="quote-box emerald-border">
+            <span class="hadith-text">«وإنَّه لأوَّلُ مالٍ اعتقدتُه»</span>
+            <span class="muted-text">واللفظ الصحيح المشهور: «تأثّلتُه»، وفي لفظ المسند: «اعتقدتُه» أي اتخذتُه.</span>
+          </div>
+          <button type="button" class="detail-toggle-btn" onclick="toggleDrawer(this)" aria-expanded="false">
+            <span>الفرق الدقيق بين السَّلَب والغنيمة</span>
+            <span>+</span>
+          </button>
+          <div class="detail-drawer">
+            <p class="muted-text"><strong>الغنيمة:</strong> الأموال المتحصّلة بعد المعركة عموماً دون معرفة من أحرزها بعينه.</p>
+            <p class="muted-text"><strong>السَّلَب:</strong> ما يكون مع القتيل من سلاحه وملابسه ودراهمه ودنانيره، لقوله ﷺ: «من قتل قتيلاً فله سلبه» (لأنه لو قُتل المسلم لأخذه المشرك منه)، ثم يأخذ القاتل بعد السلب نصيباً آخر في الغنيمة.</p>
+          </div>
+        </article>
+      </div>
+
+      <!-- Visual 3-Stage Heart Diagram -->
+      <div class="stages-wrapper">
+        <div>
+          <span class="badge-emerald">المخطط البصري المتدرج</span>
+          <h3 class="card-title" style="margin-top: var(--space-sm);">المراتب القلبية الثلاث لتكوين العقيدة</h3>
+          <p class="muted-text">اضغط على كل مرتبة لتتبّع انتقال الجُمل النافعة الثابتة من الفهم والطلب إلى عمق الفؤاد:</p>
+        </div>
+
+        <div class="stages-track" role="tablist" aria-label="المراتب القلبية الثلاث">
+          <button type="button" class="stage-step-btn is-active" id="stage-btn-0" onclick="selectHeartStage(0)" role="tab" aria-selected="true">
+            <span class="stage-num">٠١</span>
+            <span class="stage-name">العلم والتحصيل</span>
+            <span class="muted-text">اتخاذ العقيدة الصحيحة وفهمها</span>
+          </button>
+          <button type="button" class="stage-step-btn" id="stage-btn-1" onclick="selectHeartStage(1)" role="tab" aria-selected="false">
+            <span class="stage-num">٠٢</span>
+            <span class="stage-name">المحبة القلبية</span>
+            <span class="muted-text">محبة الحق الموروث عن السلف</span>
+          </button>
+          <button type="button" class="stage-step-btn" id="stage-btn-2" onclick="selectHeartStage(2)" role="tab" aria-selected="false">
+            <span class="stage-num">٠٣</span>
+            <span class="stage-name">الاستمساك والرسوخ</span>
+            <span class="muted-text">الشجرة الثابتة في الفؤاد إلى الممات</span>
+          </button>
+        </div>
+
+        <div class="stage-detail-panel" id="stage-detail-panel" aria-live="polite">
+          <h4 class="card-title" id="stage-detail-title">المرتبة الأولى: العلم والتحصيل (الاتخاذ الصحيح)</h4>
+          <p class="prose-text" id="stage-detail-body">
+            العقيدة هي جمل نافعة ثابتة صحيحة من الكتاب والسنة والإجماع وكلام المتقدمين في هذه المسائل. يبدأ المسلم باتخاذها عبر طلب العلم وتحصيلها وفهمها وحفظها على وجه صحيح سليم.
+          </p>
+          <div class="quote-box" id="stage-detail-quote">
+            <span class="muted-text">القاعدة: «لا بد أن تكون لك عقيدة تعتقدها أي تتخذها، فتعلمها، ثم تحبها، ثم تستمسك بها حتى تغلظ في قلبك وتشتد».</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Critique of Tajarrud & Heraclius Comparison -->
+      <div class="split-grid">
+        <article class="surface-card warn-tint">
+          <span class="badge-warn">تحذير منهجي</span>
+          <h3 class="card-title">نقد دعوى «التجرد» والمناظرات العبثية</h3>
+          <p class="prose-text">
+            بعد محبة العقيدة يجب الاستمساك بها بقوة، فلا يُفتح فيها باب النقاش والمساومة بقول القائل: «نفتح حواراً حراً، أنت لك الحق وأنا لي الحق، وكل واحد يتجرد».
+          </p>
+          <p class="prose-text">
+            فلا يوجد شيء اسمه «التجرد» في العقيدة؛ وإياك أن تقول: «سأترك الحق الذي عندي وتترك الباطل الذي عندك ونتباحث»؛ فإنها طريقة فاسدة تفضي إلى المماحلات والدوار والحيرة.
+          </p>
+        </article>
+
+        <article class="surface-card emerald-tint">
+          <span class="badge-emerald">شاهد حوار هرقل مع أبي سفيان</span>
+          <h3 class="card-title">الفرق بين العقيدة والانتماءات الحزبية العارضة</h3>
+          <p class="prose-text">
+            سأل هرقل أبا سفيان: «هل أتباعه يزيدون أم ينقصون؟» قال: «بل يزيدون»، فقال هرقل: «هكذا أتباع الرسل». فأهل العقيدة لا يتركونها إذا عرفوها وأحبوها واستمسكوا بها وربطوا بها حياتهم ومصيرهم، إلا أن يريد الله بأحدهم بلاءً (نسأل الله العافية).
+          </p>
+          <p class="prose-text">
+            بخلاف أي حزب أو جماعة أو انتماء عارض؛ فالناس فيه دخولٌ وخروج كمن يدخلون دواراً ويخرجون منه: إذا أغضبهم أحد تركوه وتشنّجوا، وإذا أثنى عليهم وصفّق لهم وطبطب على رؤوسهم عادوا مسرعين!
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- SECTION 2: Sources of Aqidah & Codification -->
+    <section class="lecture-section reveal-on-scroll" id="section-sources">
+      <div class="section-header">
+        <span class="section-kicker">المحور الثاني · الأصول والمصادر والتدوين</span>
+        <h2 class="section-title">مصادر العقيدة <em>ومراتب الحجية</em>، وطبيعة التدوين عند الأئمة</h2>
+        <p class="section-intro">
+          لا تُؤخذ العقيدة إلا من مصادرها المشروعة بتراتبها الأصولي الدقيق، مع التمييز الصارم بين رواية الصحابي ورأيه، وبين ما ثبت فيه أثر وما استجد بعد الصحابة.
+        </p>
+      </div>
+
+      <!-- Filterable Sources Matrix -->
+      <div class="filter-row" role="group" aria-label="تصفية مصادر العقيدة">
+        <button type="button" class="filter-btn is-active" onclick="filterSources('all', this)">جميع المصادر والمراتب</button>
+        <button type="button" class="filter-btn" onclick="filterSources('primary', this)">الكتاب والسنة</button>
+        <button type="button" class="filter-btn" onclick="filterSources('ijma', this)">الإجماع بنوعيه</button>
+        <button type="button" class="filter-btn" onclick="filterSources('athar', this)">أقوال الصحابة والتابعين</button>
+      </div>
+
+      <div class="accordion-list" id="sources-accordion">
+        <!-- Source 1: Quran -->
+        <div class="accordion-item is-open" data-source-cat="primary">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="true">
+            <div class="accordion-head-meta">
+              <span class="badge-emerald">المصدر الأول</span>
+              <strong class="card-title">كتاب الله عز وجل (القرآن الكريم)</strong>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p class="prose-text">
+              هو المصدر الأول والأصل الأعظم الذي تُستقى منه العقيدة؛ ومسائل الاعتقاد مبثوثة في القرآن كله (في خطاب الآلاء، والأخبار، وقصص السابقين، وأحوال المغيبات)، ولا تقتصر على سور محددة دون غيرها. ومنكره كافر بالاتفاق.
+            </p>
+          </div>
+        </div>
+
+        <!-- Source 2: Sunnah -->
+        <div class="accordion-item is-open" data-source-cat="primary">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="true">
+            <div class="accordion-head-meta">
+              <span class="badge-emerald">المصدر الثاني</span>
+              <strong class="card-title">صحيح السنة النبوية</strong>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p class="prose-text">
+              هو المصدر الثاني والحجة القاطعة الثابتة عن رسول الله ﷺ، ومنكر السنة كافر كمنكر القرآن. وفي دواوين السنة — كصحيح البخاري — يمثل الاعتقاد نحو ثلث الأبواب والكتب مباشرةً.
+            </p>
+          </div>
+        </div>
+
+        <!-- Source 3a: Explicit Consensus -->
+        <div class="accordion-item" data-source-cat="ijma">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+            <div class="accordion-head-meta">
+              <span class="badge-emerald">المصدر الثالث · أ</span>
+              <strong class="card-title">الإجماع الصريح (حجيته كالنص ومنكره كافر)</strong>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p class="prose-text">
+              <strong>معناه:</strong> أن يجتمع الصحابة على قول، وهو قليل جداً، ولا بد لهذا الإجماع من مستند، ومستند الإجماع الصريح هو النص.
+            </p>
+            <p class="prose-text">
+              <strong>حجيته:</strong> لا فرق بين الإجماع الصريح وبين نص القرآن ونص السنة؛ ولذلك فمنكر الإجماع الصريح كافر كمنكر السنة ومنكر القرآن.
+            </p>
+            <div class="quote-box emerald-border">
+              <span class="quran-verse">﴿وَمَن يُشَاقِقِ الرَّسُولَ مِن بَعْدِ مَا تَبَيَّنَ لَهُ الْهُدَىٰ وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ نُوَلِّهِ مَا تَوَلَّىٰ وَنُصْلِهِ جَهَنَّمَ﴾</span>
+              <span class="muted-text">قال الإمام الشافعي كلاماً معناه أن هذه الآية دلّت على حجية الإجماع في قوله تعالى: «ويتبع غير سبيل المؤمنين».</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Source 3b: Silent Consensus -->
+        <div class="accordion-item" data-source-cat="ijma">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+            <div class="accordion-head-meta">
+              <span class="badge-gold">المصدر الثالث · ب</span>
+              <strong class="card-title">الإجماع السكوتي (أقوى من قول الصحابي المنفرد)</strong>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p class="prose-text">
+              <strong>معناه:</strong> أن يقول الصحابي قولاً (لا رواية) لم يرد فيه نص، ويثبت عندنا بيقين أن هذا القول قد استفاض بين طائفة من الصحابة فلم ينكروه؛ فهذا يُشعر بموافقتهم ورضاهم عنه، لأن الصحابة — وهم أئمة الناس هدىً وعلماً وديانةً — حاشاهم أن يسمعوا باطلاً فيقرّوه.
+            </p>
+            <p class="prose-text">
+              <strong>حكمه ومكانته:</strong> فيه نزاع أصولي من حيث الحجية، لكنه إذا قورن بقول الصحابي بمفرده فهو أقوى منه؛ وإذا كان بعض الأصوليين ذهب إلى حجية قول الصحابي، فمن باب أولى أن يُذهب إلى حجية الإجماع السكوتي. ومما لا شك فيه أنه يبعث في النفس الطمأنينة والمحبة والرضا بتقرير المسألة العقدية لتكلّم الصحابة فيها.
+            </p>
+          </div>
+        </div>
+
+        <!-- Source 4: Companion Sayings & Narration vs Opinion -->
+        <div class="accordion-item" data-source-cat="athar">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+            <div class="accordion-head-meta">
+              <span class="badge-gold">المصدر الرابع · أ</span>
+              <strong class="card-title">الأقوال المفردة الثابتة عن الصحابة (الفرق بين الرواية والرأي)</strong>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p class="prose-text">
+              <strong>القاعدة عند المحققين من أهل الأصول:</strong> الحجة في <strong>رواية</strong> الصحابي لا في <strong>قول/رأي</strong> الصحابي؛ لأن الصحابي عندما يروي عن رسول الله ﷺ لا يكذب ولا يخطئ، بخلاف ما يقوله من رأيه واجتهاده فقد يخطئ (وقد ثبت أن بعض الصحابة تأولوا مسائل وجانبوا فيها الصواب).
+            </p>
+            <p class="prose-text">
+              <strong>تفصيل الخلاف في قول الصحابي:</strong> ذهب المحققون من علماء الأصول إلى أن قول الصحابي ليس بحجة لا سيما إذا خُولف، إذ قول أحدهم ليس بأولى من قول الآخر. وحاول بعض المحررين جعل الصحابة مقامات في الاجتهاد: فإذا خالف أبا بكر غيرُه قُدّم قول أبي بكر، وإذا اتفق الثلاثة وخالفهم غيرهم قُدّم الثلاثة، ومثل ذلك نقله ابن القيم في كتابه القيم «إعلام الموقعين».
+            </p>
+            <div class="quote-box">
+              <strong>الأقوال المفردة التي لا مجال للرأي فيها:</strong>
+              <p class="muted-text">هي مصادر في الاعتقاد متى عُلم أن مثلها يُؤتى عن طريق النقل؛ مثل قول عبد الله بن عباس في الكرسي: «الكرسي موضع قدمي الرحمن من العرش». فهذا لا يمكن أن يكون ابن عباس قد اجتهد فيه، بل الغالب أنه سمعه من رسول الله ﷺ، ولو كان قد سمعه من بعض أهل الكتاب لأشار إلى ذلك بأي صيغة.</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Source 5: Tabi'un & Early Imams on New Issues -->
+        <div class="accordion-item" data-source-cat="athar">
+          <button type="button" class="accordion-trigger" onclick="toggleAccordion(this)" aria-expanded="false">
+            <div class="accordion-head-meta">
+              <span class="badge-gold">المصدر الرابع · ب</span>
+              <strong class="card-title">أقوال التابعين والأئمة فيما استجد بعد عصر الصحابة</strong>
+            </div>
+            <svg class="chevron-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <polyline points="6 9 12 15 18 9"></polyline>
+            </svg>
+          </button>
+          <div class="accordion-body">
+            <p class="prose-text">
+              ما دون قول الصحابي فالأمر فيه واسع، إلا إذا عُدم فيه أثر سابق؛ أي مسألة جديدة نشأت ونبتت فيما بعد الصحابة ولم يتكلم فيها الصحابة وتكلم فيها التابعون والأئمة الأعلام، فإن أقوال التابعين والأئمة فيها تكون <strong>حجة</strong>.
+            </p>
+            <ul class="styled-list">
+              <li>كلام المتقدمين في مسائل الصفات: كالكلام الثابت عن الإمام مالك أو غيره يُعد حجة في المسألة.</li>
+              <li>كلام أبي العالية في معنى الاستواء: من أقوى الكلام الموجود، وقد رواه الإمام البخاري.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- Summary Matrix Table + Codification History -->
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>المصدر</th>
+              <th>درجة الحجية</th>
+              <th>الضابط الأصولي المذكور</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>القرآن الكريم</strong></td>
+              <td>حجة قطعية أصلية</td>
+              <td>مبثوثة فيه العقيدة في الآلاء والأخبار والقصص والمغيبات، ومنكره كافر.</td>
+            </tr>
+            <tr>
+              <td><strong>السنة الصحيحة</strong></td>
+              <td>حجة قطعية</td>
+              <td>منكرها كمنكر القرآن؛ ويحوي صحيح البخاري ثلث أبوابه في العقيدة مباشرة.</td>
+            </tr>
+            <tr>
+              <td><strong>الإجماع الصريح</strong></td>
+              <td>حجة كالكتاب والسنة</td>
+              <td>قليل ومستنده النص؛ دلّت عليه آية ﴿وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ﴾، ومنكره كافر.</td>
+            </tr>
+            <tr>
+              <td><strong>الإجماع السكوتي</strong></td>
+              <td>أقوى من قول الصحابي</td>
+              <td>في حجيته نزاع، لكنه يبعث الطمأنينة؛ إذ حاشا الصحابة أن يسمعوا باطلاً فيقروه.</td>
+            </tr>
+            <tr>
+              <td><strong>قول الصحابي المفرد</strong></td>
+              <td>مصدر في الغيب لا حجة بالرأي</td>
+              <td>الحجة في روايته لا في رأيه إذا خولف، إلا ما لا يُقال بالرأي كأثر ابن عباس في الكرسي.</td>
+            </tr>
+            <tr>
+              <td><strong>أقوال التابعين والأئمة</strong></td>
+              <td>حجة عند عدم الأثر السابق</td>
+              <td>في المسائل المستجدة بعد الصحابة كالصفات عن مالك ومعنى الاستواء عن أبي العالية.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Codification & Early Books -->
+      <article class="surface-card tonal-band">
+        <span class="badge-emerald">طبيعة التدوين العقدي</span>
+        <h3 class="card-title">كيف جُمعت العقيدة من مظانها؟ ومكانة صحيح البخاري ورسائل الأئمة</h3>
+        <p class="prose-text">
+          لم تكن مسائل الاعتقاد مجموعة في أبواب مفردة في العصر الأول ولا الثاني لأن العلوم ومنهجية تصنيفها لم تكن قد نضجت بعد؛ بل كانت مبثوثة في القرآن كله بحيث يصعب فصله عن غيره، ومبثوثة في السنة. ففي <strong>صحيح البخاري</strong> (الذي يقارب تسعين كتاباً ويزيد قليلاً) نجد ثلث أبوابه مباشرةً في الاعتقاد دون أن يسميه البخاري كتاب العقيدة، ومن كتبه:
+        </p>
+        <div class="filter-row">
+          <span class="badge-gold">كتاب التوحيد</span>
+          <span class="badge-gold">كتاب الاعتصام بالكتاب والسنة</span>
+          <span class="badge-gold">كتاب أخبار الآحاد (إثبات خبر الواحد)</span>
+          <span class="badge-gold">كتاب العلم</span>
+          <span class="badge-gold">كتاب النبوات</span>
+          <span class="badge-gold">كتاب الفضائل ومناقب الصحابة</span>
+          <span class="badge-gold">جزء كبير من كتاب المغازي</span>
+        </div>
+        <p class="prose-text">
+          فلما نضجت العلوم في العصور التالية، اجتهد الأئمة في جمع مسائل الاعتقاد وتأليف رسائل مفردة فيها نُسبت إليهم، ومن نماذجها المذكورة في المحاضرة:
+        </p>
+        <ul class="styled-list">
+          <li><strong>عقيدة الحافظ الإسماعيلي:</strong> عقيدة ماتعة.</li>
+          <li><strong>عقيدة البربهاري.</strong></li>
+          <li><strong>عقيدة الإمام أحمد.</strong></li>
+          <li><strong>عقيدة الطبري</strong> (كما يسوق اللالكائي في كتابه اعتقاد كل إمام ويذكر اعتقاده).</li>
+          <li><strong>رسالة «اعتقاد أصحاب الحديث»:</strong> للإمام أبي عثمان إسماعيل بن عبد الرحمن الصابوني.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- SECTION 3: Biography of Imam Al-Sabuni -->
+    <section class="lecture-section reveal-on-scroll" id="section-sabuni">
+      <div class="section-header">
+        <span class="section-kicker">المحور الثالث · السيرة والشيوخ والتلاميذ</span>
+        <h2 class="section-title">ترجمة شيخ الإسلام <em>أبي عثمان الصابوني</em> (<bdi dir="ltr">373هـ – 449هـ</bdi>)</h2>
+        <p class="section-intro">
+          من أعيان القرن الخامس الهجري وقد أدرك القرن الرابع؛ عالمٌ موسوعيٌّ في الحديث والفقه والتفسير واللغة، قليل التصنيف، طاغي الولع بالتعليم والوعظ والطهارة.
+        </p>
+      </div>
+
+      <!-- Profile + Timeline -->
+      <div class="split-grid">
+        <article class="surface-card">
+          <span class="badge-emerald">البطاقة التعريفية والصفات</span>
+          <h3 class="card-title">أبو عثمان إسماعيل بن عبد الرحمن النيسابوري الصابوني</h3>
+          <ul class="styled-list">
+            <li><strong>النسبة (وفق السمعاني في «الأنساب»):</strong> سُمي بالصابوني لأن أحد أجداده كان يعمل بصناعة الصابون وبيعه.</li>
+            <li><strong>النشأة والتكوين:</strong> اجتهد في طلب العلم ورحل وحصّل وسمع من الأكابر.</li>
+            <li><strong>الورع والطهارة:</strong> كان يتحرى الحلال في مأكله ومشربه وملبسه، وإماماً في هديه ودلّه وسمته، وحسن العبادة والأدب.</li>
+            <li><strong>ملازمة الوضوء:</strong> اشتغل بالوعظ والتذكير والفقه والحديث نحواً من ٢٠ سنة، وكان لا يتكلم في مجلس إلا وهو على طهارة (متوضئاً)، نظير هدي الإمام مالك الذي كان يغتسل ويلبس أجمل ثيابه ويتطيب فإذا حدّث عن رسول الله ﷺ بكى وارتعش قلبه.</li>
+            <li><strong>التفسير وقلة التصنيف:</strong> مكث في تفسير آية واحدة نحواً من شهر؛ فأدرجه أصحاب «طبقات المفسرين» في أئمة التفسير. ووصفه المعاصرون واللاحقون بأنه شيخ الإسلام والحافظ والفقيه والمفسر واللغوي، وكان قليل التصنيف لشدة ولعه بالتعليم والتدريس، ولم يبقَ من تراثه فيما يُعلم إلا رسالة «اعتقاد أصحاب الحديث».</li>
+          </ul>
+        </article>
+
+        <div class="timeline" aria-label="الخط الزمني لحياة الإمام الصابوني">
+          <div class="timeline-node">
+            <span class="timeline-year"><bdi dir="ltr">373هـ</bdi> · المولد في نيسابور</span>
+            <p class="muted-text">وُلد في أسرة علم ودعوة، وكان أبوه واعظاً مشهوراً بنيسابور.</p>
+          </div>
+          <div class="timeline-node">
+            <span class="timeline-year">محنة استشهاد والده</span>
+            <p class="muted-text">اشتد والده على بعض المخالفين للسنة، فتجرأ عليه بعض السفهاء فقتلوه شهيداً (نحسبه كذلك)، فكان ضحية السفاهة والتعصب المذهبي المقيت.</p>
+          </div>
+          <div class="timeline-node">
+            <span class="timeline-year">عشرون عاماً في الوعظ والتدريس</span>
+            <p class="muted-text">تصدّر للتعليم والوعظ والفقه والحديث، ولقيه القرناء والأئمة كالبيهقي وتلقوا عنه.</p>
+          </div>
+          <div class="timeline-node">
+            <span class="timeline-year">عصر الخميس <bdi dir="ltr">449هـ</bdi> · الوفاة (٧٧ عاماً)</span>
+            <p class="muted-text">بينما يعظ الناس يوم الجمعة عند قوله تعالى في سورة النحل: ﴿أَفَأَمِنَ الَّذِينَ مَكَرُوا السَّيِّئَاتِ أَن يَخْسِفَ اللَّهُ بِهِمُ الْأَرْضَ﴾، بالغ في التأمل والوعظ حتى فجأه وجعٌ شديد في بطنه وحُمل إلى بيته، ثم ودّع تلاميذه وأهله وأصحابه ومات عصر الخميس عن ٧٧ عاماً.</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Interactive Teachers & Students Network -->
+      <div class="network-panel">
+        <div>
+          <span class="badge-gold">الشبكة العلمية التفاعلية</span>
+          <h3 class="card-title" style="margin-top: var(--space-sm);">شيوخ الإمام الصابوني وتلاميذه</h3>
+          <p class="muted-text">تنبيه منهجي: من أعظم ما تُعرف به شيوخ المصنِّف مصنفاته نفسها؛ وقد نص الصابوني على شيوخه في هذه الرسالة. اختر أي علم من الشبكة لعرض ترجمته الموجزة وعلاقته بالإمام:</p>
+        </div>
+
+        <div class="network-grid">
+          <div class="network-col">
+            <span class="badge-emerald">شيوخ الإمام الصابوني (٤)</span>
+            <button type="button" class="scholar-node-btn is-selected" data-scholar="hakim" onclick="selectScholar('hakim', this)">
+              <strong>أبو عبد الله الحاكم النيسابوري</strong>
+              <span class="muted-text">صاحب المستدرك على الصحيحين</span>
+            </button>
+            <button type="button" class="scholar-node-btn" data-scholar="khuzaymah" onclick="selectScholar('khuzaymah', this)">
+              <strong>إمام الأئمة محمد بن إسحاق بن خزيمة</strong>
+              <span class="muted-text">روى عنه بواسطة حفيده</span>
+            </button>
+            <button type="button" class="scholar-node-btn" data-scholar="khaffaf" onclick="selectScholar('khaffaf', this)">
+              <strong>أحمد بن عمر الخفّاف</strong>
+              <span class="muted-text">من جملة شيوخه المحدّثين</span>
+            </button>
+            <button type="button" class="scholar-node-btn" data-scholar="harawi" onclick="selectScholar('harawi', this)">
+              <strong>أبو عبيد أحمد بن محمد الهروي</strong>
+              <span class="muted-text">صاحب «الغريبين» · ت ٤٠١هـ</span>
+            </button>
+          </div>
+
+          <div class="network-center">
+            <span class="badge-gold">قطب الإسناد</span>
+            <strong class="card-title">أبو عثمان الصابوني</strong>
+            <span class="muted-text"><bdi dir="ltr">373هـ – 449هـ</bdi></span>
+            <span class="muted-text">أخذ عن الأكابر وأفاد الأقران واللاحقين</span>
+          </div>
+
+          <div class="network-col">
+            <span class="badge-emerald">تلاميذ الإمام الصابوني (٣)</span>
+            <button type="button" class="scholar-node-btn" data-scholar="bayhaqi" onclick="selectScholar('bayhaqi', this)">
+              <strong>الإمام أبو بكر أحمد بن الحسين البيهقي</strong>
+              <span class="muted-text">صاحب السنن · قرينه وتلميذه</span>
+            </button>
+            <button type="button" class="scholar-node-btn" data-scholar="sulami" onclick="selectScholar('sulami', this)">
+              <strong>أبو القاسم علي بن محمد السلمي المصيصي</strong>
+              <span class="muted-text">الفقيه الشافعي · ت ٤٨٧هـ</span>
+            </button>
+            <button type="button" class="scholar-node-btn" data-scholar="ruyani" onclick="selectScholar('ruyani', this)">
+              <strong>فخر الإسلام أبو المحاسن الروياني</strong>
+              <span class="muted-text">عبد الواحد بن إسماعيل · ت ٥٠٢هـ</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="scholar-inspector" id="scholar-inspector" aria-live="polite">
+          <span class="badge-gold" id="scholar-role">شيخ الإمام الصابوني</span>
+          <h4 class="card-title" id="scholar-name">أبو عبد الله الحاكم النيسابوري</h4>
+          <p class="prose-text" id="scholar-bio">
+            من أبرز شيوخ الإمام الصابوني، وهو الإمام الحافظ صاحب كتاب «المستدرك على الصحيحين».
+          </p>
+        </div>
+      </div>
+
+      <!-- Analysis of Tasawwuf in Sabuni's Biography -->
+      <article class="surface-card tonal-band">
+        <span class="badge-gold">تحرير منهجي لقول المترجمين: «كان إماماً في الحديث والفقه والتصوف»</span>
+        <h3 class="card-title">أصل كلمة «التصوف» وميزان شيخ الإسلام ابن تيمية في تصنيف المتصوفة</h3>
+        <p class="prose-text">
+          <strong>أصل التسمية:</strong> كلمة التصوف منسوبة إلى <strong>لبس الصوف</strong> — وليست نسبة إلى كلمة «صوفيا» (الحكمة)، ولا إلى أهل الصُّفّة في المسجد النبوي، ولا إلى قبيلة بني صوفة. ويؤيد ذلك أثر التابعي ابن سيرين في أواخر القرن الثاني أو بدايات القرن الثالث الهجري حين رأى قوماً يلبسون الصوف وقيل له إنهم المتنسكون يتشبهون بعيسى بن مريم، فقال: «لَهديُ محمد ﷺ أحبّ إلينا من هدي عيسى بن مريم» (إشارة إلى أن النبي ﷺ كان يلبس القطنية والحِبرة والجبة وثياب المقوقس القطنية).
+        </p>
+        <p class="prose-text">
+          <strong>الإنصاف العلمي:</strong> بين غلاةٍ زعموا أن التصوف هو الإسلام كله، وآخرين أطلقوا عليه الكفر والبدعة والشرك، كان أنصفُ من بحث المسألة شيخ الإسلام ابن تيمية في «مجموع الفتاوى» (مجلد التصوف ومجلد السلوك)؛ إذ أصّل الكلمة ونشأتها وصنّف المنتسبين إليها إلى ثلاثة أقسام:
+        </p>
+        <div class="card-grid">
+          <div class="surface-card warn-tint">
+            <h4 class="card-title">١. ملاحدة المتصوفة وفلاسفتهم</h4>
+            <p class="muted-text">
+              كالسهروردي، وابن عربي (محيي الدين المتفلسف الذي قدّم الفلسفة، بخلاف الفقيه المالكي المتسنن أبي بكر بن العربي)، وابن سبعين، والحلاج، وابن الفارض؛ القائلين بوحدة الوجود والحلول والاتحاد. يُسقط بعضهم التكاليف بآية ﴿وَاعْبُدْ رَبَّكَ حَتَّىٰ يَأْتِيَكَ الْيَقِينُ﴾، ويؤوّلون القرآن تأويلاً قرمطياً (كتفسير «اخلع نعليك» بالروح والجسد!)، ويستدلون بأثر «كنت كنزاً مخفياً» ليجعلوا الخلق مرآةً مجلوّة يرى الله فيها نفسه، مع مصطلحات الفناء والاصطلام والسحق والمحق.
+            </p>
+          </div>
+          <div class="surface-card">
+            <h4 class="card-title">٢. المخلّطون وأهل البدع والضلال</h4>
+            <p class="muted-text">
+              خلطوا وغلب عليهم الابتداع والضلال، ومنهم كثير من «الطرقية» الذين يعتمدون على خداع الأبصار بالسحر والتخييل، كإدخال الأسياخ في الأفواه والسيوف بين الجنبات والرقاب، وهو من باب قوله تعالى: ﴿وَاسْتَرْهَبُوهُمْ وَجَاءُوا بِسِحْرٍ عَظِيمٍ﴾. وهؤلاء يُنكر عليهم وتُقام عليهم الحجة النبوية الرساليه ولا يُكفرون إلا بإتيان فعل كفري بضوابط التكفير المقررة.
+            </p>
+          </div>
+          <div class="surface-card emerald-tint">
+            <h4 class="card-title">٣. متسننة الصوفية (منزلة الصابوني)</h4>
+            <p class="muted-text">
+              يظهرون السنة ويعملون بها، ويجلّون الصحابة وأهل العلم، وهم على العقيدة السلفية والفهم السلفي وتعظيم الكتاب والسنة؛ كسهل بن عبد الله التستري القائل: «لا أقبل الخاطر حتى أحكّمه على الكتاب والسنة». غير أن قلوبهم كانت رقيقة ضعيفة إذا ورد عليها قوة المعاني الواردة — كجهاز <bdi dir="ltr">220V</bdi> يصله تيار <bdi dir="ltr">600V</bdi> — حصل لها ذهولٌ ووله (كما مات قاضي البصرة عند سماع ﴿فَإِذَا نُقِرَ فِي النَّاقُورِ﴾ وكما تأثر الصابوني حتى مرض ومات). وقال ابن تيمية في شطح غير المتزن منهم: «يُطوى ولا يُروى». أما قلوب الصحابة فكانت أقوى وأنقى وأطهر: تقشعر جلودهم وتفيض أعينهم ولهم أزيز كأزيز المرجل بلا صراخ ولا عويل.
+            </p>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 4: Isnad, Text Opening & Grave Visit Analysis -->
+    <section class="lecture-section reveal-on-scroll" id="section-isnad">
+      <div class="section-header">
+        <span class="section-kicker">المحور الرابع · توثيق النص وتحقيق المسألة</span>
+        <h2 class="section-title">إسناد رسالة <em>«اعتقاد أصحاب الحديث»</em>، ومطلعها، وتحرير مسألة زيارة القبر</h2>
+        <p class="section-intro">
+          طريقة الإسناد في حفظ النصوص خصيصة تفرّدت بها أمة الإسلام عن سائر الأمم — كما أثبت الحافظ ابن حجر أسانيد البخاري في مقدمته — وتحقيق النص يتضمن ثلاث ركائز: <strong>نسبة النص، وضبط النص، وخدمة النص</strong>.
+        </p>
+      </div>
+
+      <!-- Isnad Paths -->
+      <div class="isnad-grid">
+        <article class="surface-card">
+          <span class="badge-emerald">الطريق الأول والثاني (مع التحويل)</span>
+          <h3 class="card-title">أسانيد الحنابلة والمحدّثين المتصلة بالصابوني</h3>
+          <div class="isnad-step"><span class="isnad-tag">١</span><span>قاضي القضاة بدمشق نظام [الدين] عمر بن إبراهيم بن محمد بن مفلح الصالحي الحنبلي (إجازة مشافهة)</span></div>
+          <div class="isnad-step"><span class="isnad-tag">٢</span><span>الحافظ أبو عبد الله محمد بن عبد الله بن أحمد بن المحب المقدسي (إجازة إن لم يكن سماعاً)</span></div>
+          <div class="isnad-step"><span class="isnad-tag">٣</span><span>الشيخ جمال الدين عبد الرحمن بن أحمد بن عمر بن شُكر، وأبو عبد الله محمد بن المحب المقدسي</span></div>
+          <div class="isnad-step"><span class="isnad-tag">٤</span><span>عن الأول (ابن شكر): إسماعيل بن أحمد بن الحسين العراقي (سماعاً) ← أبو الفتح عبد الله بن أحمد الخرقي (إجازة). وعن الثاني (ابن المحب): أحمد بن عبد الدائم</span></div>
+          <div class="isnad-step"><span class="isnad-tag">ح</span><span>تحويل: المحدث تاج الدين محمد بن عماد الدين إسماعيل بن بردس البعلي (في كتابه) ← أبو عبد الله محمد بن إسماعيل بن الخباز (شفاهاً) ← أحمد بن عبد الدائم (إجازة إن لم يكن سماعاً)</span></div>
+          <div class="isnad-step"><span class="isnad-tag">٥</span><span>الحافظ عبد الغني بن عبد الواحد بن علي بن سرور المقدسي ← الخرقي (سماعاً)</span></div>
+          <div class="isnad-step"><span class="isnad-tag">٦</span><span>أبو بكر عبد الرحمن بن إسماعيل الصابوني ← حدثنا والدي شيخ الإسلام أبو عثمان إسماعيل بن عبد الرحمن الصابوني</span></div>
+        </article>
+
+        <article class="surface-card">
+          <span class="badge-gold">الطريق الثالث + مطلع الرسالة</span>
+          <h3 class="card-title">سند قاضي القضاة عز الدين ومطلع الرسالة</h3>
+          <div class="isnad-step"><span class="isnad-tag">١</span><span>قاضي القضاة عز الدين (إجازة مشافهة)</span></div>
+          <div class="isnad-step"><span class="isnad-tag">٢</span><span>محمود بن خليفة بن محمد بن خلف المنبجي (إجازة)</span></div>
+          <div class="isnad-step"><span class="isnad-tag">٣</span><span>الجمال (جمال الدين عبد الرحمن بن أحمد بن عمر بن شُكر) بسنده المتقدم إلى الصابوني</span></div>
+
+          <div class="quote-box emerald-border" style="margin-top: var(--space-sm);">
+            <strong>نص مطلع الرسالة:</strong>
+            <p class="prose-text">
+              «الحمد لله رب العالمين والعاقبة للمتقين وصلى الله على محمد وآله أجمعين. أما بعد: فإني لما وردت آمد طبرستان وبلاد جيلان متوجهاً إلى بيت الله الحرام وزيارة قبر نبيه محمد صلى الله عليه وعلى آله وأصحابه الكرام، سألني إخواني في الدين أن أجمع لهم فصولاً في أصول الدين التي استمسك بها الذين مضوا من أئمة الدين وعلماء المسلمين والسلف الصالحين، وهدوا ودعوا الناس إليها في كل حين، ونهوا عما يضادها وينافيها جملة المؤمنين المصدقين المتقين، ووالوا في اتباعها وعادوا فيها وبدّعوا وكفّروا من اعتقد غيرها، وأحرزوا لأنفسهم ولمن دعوهم إليها بركتها وخيرها، وأفضوا إلى ما قدموه من ثواب اعتقادهم لها واستمساكهم بها وإرشاد العباد إليها وحملهم إياهم عليها؛ فاستخرت الله تعالى وأثبت في هذا الجزء ما تيسر منها على سبيل الاختصار رجاء أن ينتفع بها أولو الألباب والأبصار، والله سبحانه يحقق الظن ويجزل علينا المنّ بالتوفيق والاستقامة على سبيل <strong>الرشد</strong> والحق بمنه وكرمه».
+            </p>
+            <span class="muted-text">ضبط نصي: أشار الشيخ إلى أن اللفظ هو «سبيل الرشد» (لا «الزهد» كما في بعض النسخ).</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Fiqh Analysis of Visiting the Prophet's Grave -->
+      <article class="surface-card tonal-band">
+        <span class="badge-gold">وقفة فقهية وتحقيق علمي · الجواب الباهر في زوار المقابر (ص ٥٤)</span>
+        <h3 class="card-title">قصد قبر النبي ﷺ بالزيارة في عبارة الصابوني بين مذهب مالك وترخيص غيره</h3>
+        <div class="split-grid">
+          <div class="surface-card">
+            <h4 class="card-title">مذهب الإمام مالك وترجيح ابن تيمية (القول الراجح)</h4>
+            <p class="prose-text">
+              كره الإمام مالك أن يقول القائل: «زرت قبر النبي ﷺ»؛ لأن السنة وردت بقصد مسجده والصلاة فيه لا بقصد قبره، وسداً لذريعة الشرك لقوله ﷺ: «اللهم لا تجعل قبري وثناً يُعبد من دون الله»، «لا تجعلوا قبري عيداً»، «لعنة الله على اليهود والنصارى اتخذوا قبور أنبيائهم وصالحيهم مساجد»، «وصلّوا عليّ حيثما كنتم فإن صلاتكم تبلغني».
+            </p>
+            <p class="prose-text">
+              ورجّح شيخ الإسلام ابن تيمية مذهب مالك لأنه إمام المدينة الذي أدرك التابعين الآخذين عن الصحابة وعملُ أهل المدينة حجة عنده؛ فكان هدي السلف أن يأتوا المدينة للصلاة في المسجد (كما في فعل ابن عمر) ثم يسلّموا على النبي ﷺ وصاحبيه، وكره مالك إطالة القيام والدعاء عند القبر أو اعتياد أهل المدينة إتيان القبر كلما دخلوا المسجد (فقد صلّوا خلف الخلفاء الأربعة وقالوا في التشهد: «السلام عليك أيها النبي ورحمة الله وبركاته» ثم قعدوا أو خرجوا)، وقال مالك: «لن يصلح آخر هذه الأمة إلا بما أصلح أولها».
+            </p>
+          </div>
+          <div class="surface-card">
+            <h4 class="card-title">القول المرخِّص والموقف المنصف من عبارة الصابوني</h4>
+            <p class="prose-text">
+              رخّص غير مالك في لفظ «زرت قبر النبي ﷺ» استدلالاً بالأحاديث العامة في زيارة القبور: «إني كنت نهيتكم عن زيارة القبور ألا فزوروها» — والأمر بعد الحظر يدل على الجواز — فإذا جاز زيارة غيره فقبره ﷺ أولى.
+            </p>
+            <div class="quote-box emerald-border">
+              <strong>تحرير الشيخ للخلاف:</strong>
+              <p class="muted-text">الراجح والأصوب عدم تعمد السفر لقصد زيارة القبر بل يُقصد المسجد للصلاة ثم يُزار القبر تبعاً، غير أن الصابوني مال هنا إلى أحد القولين المعتبرين؛ فلا يجوز أن يُقال إن مخالف هذا القول مبتدعٌ ضال أو هالك محترق أو مخالف لمنهج أهل السنة.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- SECTION 5: Student Equipment & Methodological Pitfalls -->
+    <section class="lecture-section reveal-on-scroll" id="section-methodology">
+      <div class="section-header">
+        <span class="section-kicker">المحور الخامس · التوجيه التربوي لطالب العلم</span>
+        <h2 class="section-title">عُدّة طالب العلم <em>الثلاثية</em>، والتحذير من الآفات المنهجية</h2>
+        <p class="section-intro">
+          لا يستقيم طلب العلم بمجرد سرد أسماء الكتب أو التطاول في مسائل الجدل، بل لا بد من جمع العُدّة الثلاثية التي عاش بها السلف وتجنب الآفات المهلكة.
+        </p>
+      </div>
+
+      <div class="split-grid">
+        <!-- Positive Column: 3 Pillars -->
+        <div class="surface-card emerald-tint">
+          <span class="badge-emerald">الأركان الثلاثة لعُدّة طالب العلم</span>
+          <h3 class="card-title">١. إحراز الرزق والكسب الحلال</h3>
+          <p class="prose-text">
+            لا بد لطالب العلم من حرفة أو مصدر دخل ليتغذى جسده من الحلال فيكون أدعى لقبول الدعاء، ولذلك نجد الأئمة منسوبين إلى المهن (الخزّاز، البزّاز، الخرّاز، الزجّاج، الفرّاء، الحدّاد، الإسكافي). وقد قال بعض أهل العلم لمن سأله الطلب: «يا بني هل حرزت رغيفَيك؟ اذهب فاحرز رغيفَيك ثم اطلب العلم»؛ تحذيراً من وهم الانقطاع والتفرغ الذي يضيع فيه العلم والدنيا معاً (إلا أن تُفرَّغ الهمة العالية بكفاية وتقليل للدنيا).
+          </p>
+          <p class="muted-text">
+            <strong>مثال الشيخ الألباني رحمه الله:</strong> كان يعمل في تصليح الساعات من الصباح حتى الظهر ثم ينقطع للعلم بقية يومه؛ وقد أكسبته هذه المهنة ملكتين لازمتين لطالب العلم: <strong>الدقة في النظر</strong> و<strong>الصبر</strong>.
+          </p>
+
+          <hr style="border:none; border-top: var(--warm-hairline); width:100%; margin:0;">
+
+          <h3 class="card-title">٢. الأدب والتواضع</h3>
+          <p class="prose-text">
+            حاجة طالب العلم إلى الأدب أعظم من حاجة الظمآن إلى قطرة الماء، وطلب باب واحد في الأدب خير من طلب سبعين باباً في الفقه؛ لأن العلم إذا نزل على غير مؤدب ضرّه ولم ينفعه: «والعلم حربٌ للفتى المتعالي — كالسيل حربٌ للمكان العالي».
+          </p>
+          <p class="muted-text">
+            <strong>شاهد الإمام الشافعي:</strong> كان مضرب المثل في الأدب؛ يقول لأصحابه: «إنما نحن متفاوتون في الجهل»، وكلما ازداد علماً ازداد علماً بجهله، وإذا رأيت المرء يمسك لسانه عن الفتوى فاعلم أنه على باب عظيم في العلم والورع. ولما سُئل عن كيفية طلب الأدب شبّهه بحرص «الأم الرؤوم» العطوف الحريصة على رعاية ولدها وحفظه من أدنى أذى.
+          </p>
+
+          <hr style="border:none; border-top: var(--warm-hairline); width:100%; margin:0;">
+
+          <h3 class="card-title">٣. العبادة الواسعة</h3>
+          <p class="prose-text">
+            المواظبة على النوافل، وكثرة الذكر (لا يزال لسانك رطباً بذكر الله)، وكثرة الدعاء للإخوان وتقديمهم على النفس خاصة عند الغيظ («ولك بمثل ما دعوت» فيستريح القلب). وباب العبادة واسع لا يُحتكر في قيام الليل دون غيره: الذكر والتبتل، المسامحة، طلاقة الوجه وطيب الكلام وخفض الجناح، الصدقة، قيام الليل، الصيام، تفقد الفقراء والمساكين وقضاء حوائجهم، وتعليم الجُهّال ما يلزمهم من أمر الدين.
+          </p>
+          <p class="muted-text">
+            <strong>حديث أبي بكر الصديق:</strong> حين سأل النبي ﷺ عن من زار مريضاً ومن قام الليل ومن صام ومن تصدق فأجاب أبو بكر «أنا»، وسأل: هل يُدعى أحدٌ من أبواب الجنة كلها (الريان والجهاد والصدقة والعفو)؟ قال ﷺ: «نعم، وأرجو أن تكون منهم يا أبا بكر».
+          </p>
+        </div>
+
+        <!-- Warning Column: Pitfalls -->
+        <div class="surface-card warn-tint">
+          <span class="badge-warn">التحذير من الآفات المنهجية</span>
+          <h3 class="card-title">١. الاستعراض الشكلي وحفظ أسماء الكتب</h3>
+          <p class="prose-text">
+            بعض الإخوة لديهم جَلَد في حفظ أسماء الكتب وأسماء الفنون وسردها حتى يظن السامع أنهم كالبحر المحيط علماً ومعرفة، وهم من أجهل الناس علماً؛ إذا سُئل أحدهم في مسألة فقهية أو تحقيق خلاف لم يعرف وجه الصواب ولا الخروج من الخلاف.
+          </p>
+
+          <hr style="border:none; border-top: var(--warm-hairline); width:100%; margin:0;">
+
+          <h3 class="card-title">٢. مسائل «دق الطبول»</h3>
+          <p class="prose-text">
+            طائفة تتقن مسألة أو بضع مسائل معدودة (كمسائل الديار، أو الحاكمية، أو العذر) تقرأ فيها خمس أو ست سنوات دون سواها، ثم تفتح صدورها لتمتحن الشيخ بسؤاله عنها وتورد عليه الأقوال لتزعم بعد ذلك أن الشيخ غير مستحضر ولا متمكن!
+          </p>
+          <p class="muted-text">
+            والحقيقة أن كل إنسان خلقه الله — كما في تراجم الكبار — «كانت له المسائل المحررات ووقعت منه المسائل الواهيات»؛ والتجرؤ في المسائل الطبولية بقلة أدب يورد صاحبه على شفا جرفٍ هار.
+          </p>
+
+          <hr style="border:none; border-top: var(--warm-hairline); width:100%; margin:0;">
+
+          <h3 class="card-title">٣. سوء الأدب مع أهل العلم في الأسانيد</h3>
+          <p class="prose-text">
+            التعامل مع أهل العلم وكأنهم طلبة في الحضانة؛ إذ يُسأل العالم عند قراءة الإسناد عن لقب راوٍ غامض ليُبحث عن اسمه وتُتعَب ليلته، ثم يُقاس علمه بمدى استحضاره الفوري لمثل ذلك، وهو من قلة الأدب التي تنافي سمت طلبة العلم الحقيقيين.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: Flashcards & Interactive Quiz -->
+    <section class="lecture-section reveal-on-scroll" id="section-quiz">
+      <div class="section-header">
+        <span class="section-kicker">المحور السادس · التثبيت والمراجعة</span>
+        <h2 class="section-title">بطاقات الاستذكار <em>والاختبار التفاعلي</em></h2>
+        <p class="section-intro">
+          أدوات مراجعة مبنية حصرياً على نصوص المحاضرة وشواهدها لترسيخ الفهم والتحقق من الاستيعاب.
+        </p>
+      </div>
+
+      <!-- Flashcards -->
+      <div class="flashcard-box">
+        <div class="hero-top-meta">
+          <span class="badge-emerald">بطاقات الاستذكار السريعة</span>
+          <span class="badge-gold" id="flashcard-counter">بطاقة ١ من ٨</span>
+        </div>
+
+        <button type="button" class="flashcard-stage" id="flashcard-stage" onclick="flipFlashcard()" aria-label="انقر لقلب البطاقة وإظهار الإجابة">
+          <span class="badge-gold" id="flashcard-side-label">السؤال / المفهوم</span>
+          <strong class="card-title" id="flashcard-text" style="font-size: var(--headline-size);">ما معنى «اعتقد العسل» في اللغة العربية؟</strong>
+          <span class="muted-text" id="flashcard-hint">اضغط على البطاقة لإظهار الجواب والشاهد</span>
+        </button>
+
+        <div class="flashcard-controls">
+          <div style="display:flex; gap: var(--space-sm); flex-wrap:wrap;">
+            <button type="button" class="btn-secondary" onclick="stepFlashcard(-1)">البطاقة السابقة</button>
+            <button type="button" class="btn-secondary" onclick="stepFlashcard(1)">البطاقة التالية</button>
+          </div>
+          <button type="button" class="btn-primary" onclick="flipFlashcard()">اقلب البطاقة</button>
+        </div>
+      </div>
+
+      <!-- Interactive Quiz -->
+      <div class="quiz-panel">
+        <div class="hero-top-meta">
+          <div>
+            <span class="badge-emerald">اختبار الاستيعاب (٧ أسئلة)</span>
+            <h3 class="card-title" style="margin-top: var(--space-xs);">اختبر حفظك وفهمك لمحاور المحاضرة</h3>
+          </div>
+          <span class="badge-gold" id="quiz-score-pill">النتيجة: ٠ من ٧</span>
+        </div>
+
+        <div id="quiz-questions-container" style="display:grid; gap: var(--space-md);"></div>
+
+        <div class="quiz-summary" id="quiz-summary">
+          <div>
+            <strong id="quiz-summary-title">أكمل الإجابة على الأسئلة السبعة للحصول على التقييم الكامل</strong>
+            <p class="muted-text" id="quiz-summary-desc">يظهر التصحيح الفوري مع التوثيق من نص المحاضرة أسفل كل سؤال.</p>
+          </div>
+          <button type="button" class="btn-secondary" id="quiz-reset-btn" onclick="resetQuiz(this)">إعادة الاختبار</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Closing Prayer & Source Note -->
+    <footer class="lecture-footer">
+      <div class="ornament-rule" aria-hidden="true">◆ خِتَامُ المَجْلِسِ العِلْمِيّ ◆</div>
+      <div class="quote-box emerald-border">
+        <strong>دعاء ختام المحاضرة:</strong>
+        <p class="prose-text">
+          «نسأل الله تعالى التوفيق لي ولكم ولجميع إخواني، وأن يفك الله تعالى أسرهم، وأن ينجيهم من بأسهم، وأن يشفيهم من مرضهم، وأن يرجعهم من غيبتهم، وأن يقضي عنهم دينهم، وأن ييسر أمورهم، وأن يوفقهم في حياتهم؛ وصلِّ اللهم وسلم وبارك على نبينا الحبيب محمد وعلى آله وصحبه».
+        </p>
+      </div>
+      <p class="source-note">
+        المصدر المعتمد لكافة نصوص وشواهد وتواريخ وأعلام هذه الصفحة: تفريغ محاضرة «العقيدة — ١ المقدمة» لفضيلة الشيخ أ.د أحمد النقيب.
+      </p>
+    </footer>
+
+  </main>
+
+  <script>
+    /* =========================
+       1. Data Stores (Backtick literals)
+       ========================= */
+    const heartStagesData = [
+      {
+        title: `المرتبة الأولى: العلم والتحصيل (الاتخاذ الصحيح)`,
+        body: `العقيدة عبارة عن جمل نافعة ثابتة صحيحة من الكتاب والسنة والإجماع وكلام المتقدمين في هذه المسائل. يبدأ المسلم باتخاذها عبر طلب العلم وتحصيلها وفهمها وحفظها على وجه صحيح سليم.`,
+        quote: `المقصود الأول من طلب العلم تحصيل العقيدة الصحيحة لتكون لك عقيدة تتخذها وتعلمها.`
+      },
+      {
+        title: `المرتبة الثانية: المحبة القلبية للحق`,
+        body: `كل ما تعلمه من الحق تحبه؛ ولذلك بعد أن علمت العقيدة وحصلتها لا بد أن تحبها، لأنها الحق، ولأنها الموروث العلمي الحق عن رسول الله ﷺ وصحابته والتابعين الأعلام الذين تلقفوها عن أساتذتهم الصحابة.`,
+        quote: `القاعدة القلبية: «الذي أعلمه من الحق أحبه»؛ فلا يكتفى بالعلم الجاف دون محبة وتوقير.`
+      },
+      {
+        title: `المرتبة الثالثة: الاستمساك والرسوخ إلى الممات`,
+        body: `بعد المحبة يستمسك المؤمن بالعقيدة استمساكاً قوياً لا يقبل فيه نقاشاً ولا مساومة، وينصرها ويدافع عنها ويخلص لها، حتى تمتلئ بها القلوب وتصلب فيها وتغلظ وتتجذر في الفؤاد وتنبت شجرة كبيرة أصلها ثابت وفرعها في السماء: ﴿وَجَعَلَهَا كَلِمَةً بَاقِيَةً فِي عَقِبِهِ لَعَلَّهُمْ يَرْجِعُونَ﴾، وهي كلمة التقوى: ﴿وَأَلْزَمَهُمْ كَلِمَةَ التَّقْوَى وَكَانُوا أَحَقَّ بِهَا وَأَهْلَهَا﴾، يربط بها حياته ومصيره ولا يتركها أبداً إلا أن يريد الله به بلاءً.`,
+        quote: `الاستمساك التام يمنع التقلب والدوار، ويثبت صاحبه كأتباع الرسل الذين يزيدون ولا يرجعون.`
+      }
+    ];
+
+    const scholarsData = {
+      hakim: {
+        role: `شيخ الإمام الصابوني`,
+        name: `أبو عبد الله الحاكم النيسابوري`,
+        bio: `من أبرز شيوخ الإمام أبي عثمان الصابوني الذين روى عنهم ونص عليهم في مصنفه، وهو صاحب كتاب «المستدرك على الصحيحين».`
+      },
+      khuzaymah: {
+        role: `شيخ الإمام الصابوني (بالوساطة)`,
+        name: `إمام الأئمة محمد بن إسحاق بن خزيمة`,
+        bio: `الملقب بإمام الأئمة؛ روى عنه الإمام الصابوني عن طريق حفيده أبي طاهر محمد بن الفضل.`
+      },
+      khaffaf: {
+        role: `شيخ الإمام الصابوني`,
+        name: `أحمد بن عمر الخفّاف`,
+        bio: `من جملة الشيوخ الأكابر الذين سمع منهم الإمام الصابوني وحصّل عنهم العلم في رحلته وطلبه.`
+      },
+      harawi: {
+        role: `شيخ الإمام الصابوني · ت ٤٠١هـ`,
+        name: `أبو عبيد أحمد بن محمد الهروي`,
+        bio: `اللغوي المشهور، صاحب كتاب «الغريبين في لغة القرآن ولغة الحديث»، وتوفي سنة ٤٠١هـ رحمه الله.`
+      },
+      bayhaqi: {
+        role: `قرين الإمام الصابوني وتلميذه`,
+        name: `الإمام أبو بكر أحمد بن الحسين البيهقي`,
+        bio: `صاحب «السنن» المشهور المعروف؛ كان قرناً للصابوني (كفؤاً ومناظراً ومعاصراً له)، وكان عالماً محدثاً زاهداً عابداً، ومع ذلك أخذ العلم على يد الصابوني؛ مما يدل على عظم تواضع البيهقي رحمه الله.`
+      },
+      sulami: {
+        role: `تلميذ الإمام الصابوني · ت ٤٨٧هـ`,
+        name: `أبو القاسم علي بن محمد السلمي المصيصي`,
+        bio: `الفقيه الشافعي، من التلاميذ الذين أخذوا العلم عن شيخ الإسلام الصابوني، وتوفي سنة ٤٨٧هـ.`
+      },
+      ruyani: {
+        role: `تلميذ الإمام الصابوني · ت ٥٠٢هـ`,
+        name: `فخر الإسلام أبو المحاسن عبد الواحد بن إسماعيل الروياني`,
+        bio: `من كبار تلاميذ الإمام الصابوني الذين تلقوا عنه، وتوفي سنة ٥٠٢هـ.`
+      }
+    };
+
+    const flashcardsData = [
+      {
+        q: `ما معنى «اعتقد العسل» في اللغة العربية؟`,
+        a: `يُقال «اعتقد العسل» إذا صَلُب وغلُظ واشتد قوامه بحيث لا ينقلب إذا قُلِب إناؤه، بخلاف العسل المغشوش المائي الذي يسيل كالماء.`
+      },
+      {
+        q: `ما الفرق بين «السَّلَب» و«الغنيمة» في حديث أبي قتادة؟`,
+        a: `الغنيمة هي الأموال المتحصّلة بعد المعركة عموماً، أما السَّلَب فهو ما يكون مع القتيل من سلاح وملابس ودراهم ودنانير لحديث «من قتل قتيلاً فله سلبه»، ويأخذ القاتل بعده حظاً في الغنيمة.`
+      },
+      {
+        q: `ما دلالة آية ﴿وَيَتَّبِعْ غَيْرَ سَبِيلِ الْمُؤْمِنِينَ﴾ عند الشافعي؟`,
+        a: `استدل بها الإمام الشافعي على حجية الإجماع؛ ولذا لا فرق بين الإجماع الصريح ونص الكتاب والسنة، ومنكر الإجماع الصريح كافر.`
+      },
+      {
+        q: `ما القاعدة الأصولية عند المحققين في «رواية الصحابي» و«قول/رأي الصحابي»؟`,
+        a: `الحجة في رواية الصحابي (لأنه لا يكذب ولا يخطئ في الرواية عن النبي ﷺ)، لا في قوله واجتهاده الذي قد يخطئ فيه إذا خُولف؛ إلا ما لا يُقال بالرأي كأثر ابن عباس في الكرسي.`
+      },
+      {
+        q: `كم يبلغ نصيب مسائل الاعتقاد في أبواب صحيح البخاري؟`,
+        a: `صحيح البخاري نحو تسعين كتاباً ويزيد قليلاً، وثلث أبوابه مباشرة في مسائل الاعتقاد (كالتوحيد والاعتصام وأخبار الآحاد والعلم والنبوات وفضائل الصحابة وجزء كبير من المغازي) دون أن يسميه كتاب العقيدة.`
+      },
+      {
+        q: `لماذا لُقب شيخ الإسلام أبو عثمان إسماعيل بن عبد الرحمن بالصابوني؟`,
+        a: `ذكر السمعاني في «الأنساب» أنه لُقّب بالصابوني لأن أحد أجداده كان يعمل بصناعة الصابون وبيعه.`
+      },
+      {
+        q: `ما الأركان الثلاثة التي يتضمنها «تحقيق النص» كما قررها الشيخ؟`,
+        a: `١) نسبة النص (بالإسناد)، ٢) ضبط النص، ٣) خدمة النص.`
+      },
+      {
+        q: `ما المراد بمسائل «دق الطبول» التي حذّر منها الشيخ؟`,
+        a: `أن يتقن المرء مسألة أو ثلاث مسائل لسنوات (كالديار أو الحاكمية أو العذر) ثم يمتحن بها أهل العلم ويطعن في تمكنهم إذا لم يستحضروا كل شاردة فيها، متجاهلاً أن لكل عالم «مسائل محررات ومسائل واهيات».`
+      }
+    ];
+
+    const quizQuestionsData = [
+      {
+        question: `١. في حديث أبي قتادة رضي الله عنه: «وإنّه لأول مالٍ اعتقدتُه»، ما المعنى اللغوي لكلمة «اعتقدتُه» في هذا السياق؟`,
+        options: [
+          `أنفقتُه وتصدقتُ به في سبيل الله`,
+          `اتخذتُه (والمال هنا هو البستان أو المَخْرَف الذي اشتراه بالسلب)`,
+          `أخفيتُه عن أصحابي حتى قُسّمت الغنائم`,
+          `شككتُ في حِلّيته حتى سألتُ النبي ﷺ`
+        ],
+        correctIndex: 1,
+        explanation: `في لفظ المسند للإمام أحمد: «وإنّه لأول مال اعتقدته» أي اتخذته؛ وقد اشترى أبو قتادة المَخْرَف (البستان) بسلب المشرك الذي قتله.`
+      },
+      {
+        question: `٢. ما الحكم الأصولي الصحيح الذي قرره المحققون بشأن «الإجماع السكوتي» مقارنة بقول الصحابي المنفرد؟`,
+        options: [
+          `الإجماع السكوتي أضعف من قول الصحابي المنفرد`,
+          `الإجماع السكوتي حجة قطعية يكفر منكره بالإجماع`,
+          `الإجماع السكوتي أقوى من قول الصحابي المنفرد ويبعث الطمأنينة والرضا في النفس`,
+          `لا اعتبار له مطلقاً ولا يُذكر في مصادر العقيدة`
+        ],
+        correctIndex: 2,
+        explanation: `الإجماع السكوتي فيه نزاع من حيث الحجية، لكنه أقوى من قول الصحابي بمفرده، ومن قال بحجية قول الصحابي يقول بحجية الإجماع السكوتي من باب أولى، وحاشا الصحابة أن يسمعوا باطلاً فيقروه.`
+      },
+      {
+        question: `٣. متى تكون أقوال التابعين والأئمة حجةً في مسائل الاعتقاد حسب الترتيب الذي قرره الشيخ؟`,
+        options: [
+          `عندما يُخالفون قول الصحابي في مسألة مشهورة`,
+          `في المسائل الجديدة التي نشأت بعد الصحابة وعُدم فيها أثر سابق (كمسائل الصفات والاستواء)`,
+          `في جميع مسائل الفقه والعقيدة على الإطلاق دون شرط`,
+          `إذا كانت منقولة عن أهل الكتاب فقط`
+        ],
+        correctIndex: 1,
+        explanation: `ما دون قول الصحابي فالأمر فيه واسع، إلا إذا عُدم فيه أثر سابق بأن نشأت المسألة بعد الصحابة فتكلم فيها التابعون والأئمة (ككلام مالك في الصفات وأبي العالية في الاستواء عند البخاري)، فأقوالهم فيها حجة.`
+      },
+      {
+        question: `٤. ما سبب تلقيب الإمام الصابوني بـ«الصابوني» كما نقله السمعاني في «الأنساب»، وما سنة وفاته؟`,
+        options: [
+          `نسبة إلى قرية صابون في بلاد جيلان، وتوفي سنة ٤٠١هـ`,
+          `نسبة إلى عمل أحد أجداده بصناعة الصابون وبيعه، وتوفي سنة ٤٤٩هـ عن ٧٧ عاماً`,
+          `لصفاء عقله وعبارته، وتوفي سنة ٣٧٣هـ`,
+          `نسبة إلى شيخه أبي عبيد الهروي، وتوفي سنة ٤٨٧هـ`
+        ],
+        correctIndex: 1,
+        explanation: `نقل السمعاني أنه لقب بالصابوني لأن أحد أجداده عمل بصناعة الصابون وبيعه، وقد وُلد سنة ٣٧٣هـ وتوفي عصر الخميس سنة ٤٤٩هـ عن ٧٧ عاماً.`
+      },
+      {
+        question: `٥. كيف حرّر شيخ الإسلام ابن تيمية موقفه من الصابوني عند وصف المترجمين له بـ«التصوف»؟`,
+        options: [
+          `أنه من متسننة الصوفية المعظّمين للكتاب والسنة على العقيدة السلفية، مع رقة قلب وضعف احتمال للواردات`,
+          `أنه من أهل وحدة الوجود والفناء والاصطلام كابن عربي والحلاج`,
+          `أن كلمة التصوف مشتقة من كلمة «صوفيا» بمعنى الحكمة`,
+          `أنه كان يرتدي الصوف متأثراً بأهل الصُّفّة في المدينة`
+        ],
+        correctIndex: 0,
+        explanation: `صنّف ابن تيمية المتصوفة إلى ثلاثة أقسام: ملاحدة، ومخلّطون مبتدعة، ومتسننة على العقيدة السلفية (وهو القسم الذي ينتمي إليه الصابوني)، وبيّن أن التصوف نسبة إلى لبس الصوف.`
+      },
+      {
+        question: `٦. ما القول الراجح في مسألة عبارة الصابوني «متوجهاً إلى بيت الله الحرام وزيارة قبر نبيه» كما نقله الشيخ عن ابن تيمية؟`,
+        options: [
+          `أن الصابوني مبتدع ضال لمخالفته مذهب مالك`,
+          `الراجح قول مالك وابن تيمية بعدم تعمد السفر لزيارة القبر قصداً بل يُقصد المسجد للصلاة ثم يُسلَّم تبعاً، دون تبديع من أخذ بالقول الآخر`,
+          `أنه يجب على كل من دخل المسجد النبوي إطالة القيام والدعاء عند القبر كل صلاة`,
+          `أن زيارة القبور محرمة مطلقاً ولا تدخل في الأمر بعد الحظر`
+        ],
+        correctIndex: 1,
+        explanation: `رجّح ابن تيمية مذهب مالك في قصد المسجد والصلاة فيه أولاً ثم السلام على القبر اتباعاً لهدي السلف وفعل ابن عمر، غير أن المسألة خلافية بين قولين ولا يُبدّع الصابوني فيها.`
+      },
+      {
+        question: `٧. ما الملكتان اللتان اكتسبهما الشيخ الألباني رحمه الله من مهنة تصليح الساعات كما ذكر المحاضِر؟`,
+        options: [
+          `السرعة في الجدل وكثرة التصنيف`,
+          `حفظ أسماء الكتب والفنون الظاهرة`,
+          `الدقة في النظر والصبر`,
+          `الانقطاع التام عن الناس وعدم الكسب`
+        ],
+        correctIndex: 2,
+        explanation: `عمل الشيخ الألباني في تصليح الساعات من الصباح حتى الظهر ثم تفرغ للعلم، فأكسبته هذه المهنة ملكتي الدقة في النظر والصبر، وهما ملكتان لازمتان لطالب العلم.`
+      }
+    ];
+
+    /* =========================
+       2. State Variables
+       ========================= */
+    let currentFlashcardIdx = 0;
+    let flashcardFlipped = false;
+    let searchMatches = [];
+    let currentMatchIdx = -1;
+    let quizAnswers = [];
+
+    /* =========================
+       3. Theme Toggle (Light / Dark)
+       ========================= */
+    function toggleTheme() {
+      const htmlEl = document.documentElement;
+      const isDark = htmlEl.getAttribute('data-theme') === 'dark';
+      const sunIcon = document.getElementById('theme-icon-sun');
+      const moonIcon = document.getElementById('theme-icon-moon');
+      const label = document.getElementById('theme-toggle-label');
+
+      if (isDark) {
+        htmlEl.removeAttribute('data-theme');
+        if (sunIcon) sunIcon.style.display = 'none';
+        if (moonIcon) moonIcon.style.display = 'inline-block';
+        if (label) label.textContent = `الوضع الليلي`;
+      } else {
+        htmlEl.setAttribute('data-theme', 'dark');
+        if (sunIcon) sunIcon.style.display = 'inline-block';
+        if (moonIcon) moonIcon.style.display = 'none';
+        if (label) label.textContent = `الوضع النهاري`;
+      }
+    }
+
+    /* =========================
+       4. Print / Export PDF
+       ========================= */
+    function printLecture() {
+      window.print();
+    }
+
+    /* =========================
+       5. Drawers & Accordions
+       ========================= */
+    function toggleDrawer(btn) {
+      if (!btn) return;
+      const drawer = btn.nextElementSibling;
+      if (!drawer) return;
+      const isOpen = drawer.classList.contains('is-open');
+      if (isOpen) {
+        drawer.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+        const spans = btn.querySelectorAll('span');
+        if (spans.length > 1) spans[1].textContent = `+`;
+      } else {
+        drawer.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+        const spans = btn.querySelectorAll('span');
+        if (spans.length > 1) spans[1].textContent = `−`;
+      }
+    }
+
+    function toggleAccordion(btn) {
+      if (!btn) return;
+      const item = btn.closest('.accordion-item');
+      if (!item) return;
+      const isOpen = item.classList.contains('is-open');
+      if (isOpen) {
+        item.classList.remove('is-open');
+        btn.setAttribute('aria-expanded', 'false');
+      } else {
+        item.classList.add('is-open');
+        btn.setAttribute('aria-expanded', 'true');
+      }
+    }
+
+    function filterSources(category, btn) {
+      const buttons = document.querySelectorAll('.filter-btn');
+      buttons.forEach(function (b) { b.classList.remove('is-active'); });
+      if (btn) btn.classList.add('is-active');
+
+      const items = document.querySelectorAll('#sources-accordion .accordion-item');
+      items.forEach(function (item) {
+        const cat = item.getAttribute('data-source-cat');
+        if (category === 'all' || cat === category) {
+          item.classList.remove('is-hidden');
+        } else {
+          item.classList.add('is-hidden');
+        }
+      });
+    }
+
+    /* =========================
+       6. Interactive 3-Stage Heart Diagram
+       ========================= */
+    function selectHeartStage(index) {
+      const stage = heartStagesData[index];
+      if (!stage) return;
+
+      for (let i = 0; i < 3; i++) {
+        const btn = document.getElementById('stage-btn-' + i);
+        if (btn) {
+          if (i === index) {
+            btn.classList.add('is-active');
+            btn.setAttribute('aria-selected', 'true');
+          } else {
+            btn.classList.remove('is-active');
+            btn.setAttribute('aria-selected', 'false');
+          }
+        }
+      }
+
+      const titleEl = document.getElementById('stage-detail-title');
+      const bodyEl = document.getElementById('stage-detail-body');
+      const quoteEl = document.getElementById('stage-detail-quote');
+
+      if (titleEl) titleEl.textContent = stage.title;
+      if (bodyEl) bodyEl.textContent = stage.body;
+      if (quoteEl) {
+        quoteEl.innerHTML = `<span class="muted-text">${stage.quote}</span>`;
+      }
+    }
+
+    /* =========================
+       7. Scholar Network Inspector
+       ========================= */
+    function selectScholar(key, btn) {
+      const info = scholarsData[key];
+      if (!info) return;
+
+      const allNodes = document.querySelectorAll('.scholar-node-btn');
+      allNodes.forEach(function (n) { n.classList.remove('is-selected'); });
+      if (btn) btn.classList.add('is-selected');
+
+      const roleEl = document.getElementById('scholar-role');
+      const nameEl = document.getElementById('scholar-name');
+      const bioEl = document.getElementById('scholar-bio');
+
+      if (roleEl) roleEl.textContent = info.role;
+      if (nameEl) nameEl.textContent = info.name;
+      if (bioEl) bioEl.textContent = info.bio;
+    }
+
+    /* =========================
+       8. Flashcards
+       ========================= */
+    function renderFlashcard() {
+      const item = flashcardsData[currentFlashcardIdx];
+      if (!item) return;
+
+      const counterEl = document.getElementById('flashcard-counter');
+      const sideLabelEl = document.getElementById('flashcard-side-label');
+      const textEl = document.getElementById('flashcard-text');
+      const hintEl = document.getElementById('flashcard-hint');
+
+      if (counterEl) {
+        counterEl.textContent = `بطاقة ${currentFlashcardIdx + 1} من ${flashcardsData.length}`;
+      }
+      if (flashcardFlipped) {
+        if (sideLabelEl) sideLabelEl.textContent = `الجواب والتوثيق`;
+        if (textEl) textEl.textContent = item.a;
+        if (hintEl) hintEl.textContent = `اضغط للعودة إلى السؤال`;
+      } else {
+        if (sideLabelEl) sideLabelEl.textContent = `السؤال / المفهوم`;
+        if (textEl) textEl.textContent = item.q;
+        if (hintEl) hintEl.textContent = `اضغط على البطاقة لإظهار الجواب والشاهد`;
+      }
+    }
+
+    function flipFlashcard() {
+      flashcardFlipped = !flashcardFlipped;
+      renderFlashcard();
+    }
+
+    function stepFlashcard(delta) {
+      currentFlashcardIdx = (currentFlashcardIdx + delta + flashcardsData.length) % flashcardsData.length;
+      flashcardFlipped = false;
+      renderFlashcard();
+    }
+
+    /* =========================
+       9. Interactive Quiz (7 Questions)
+       ========================= */
+    function renderQuiz() {
+      const container = document.getElementById('quiz-questions-container');
+      if (!container) return;
+
+      let html = ``;
+      for (let qIdx = 0; qIdx < quizQuestionsData.length; qIdx++) {
+        const qObj = quizQuestionsData[qIdx];
+        const chosen = quizAnswers[qIdx];
+        const isAnswered = typeof chosen === 'number';
+        const isCorrect = isAnswered && chosen === qObj.correctIndex;
+
+        let optionsHtml = ``;
+        for (let oIdx = 0; oIdx < qObj.options.length; oIdx++) {
+          let cls = `quiz-option-btn`;
+          if (isAnswered) {
+            if (oIdx === qObj.correctIndex) {
+              cls += ` is-correct`;
+            } else if (oIdx === chosen) {
+              cls += ` is-wrong`;
+            }
+          }
+          const disabledAttr = isAnswered ? ` disabled` : ``;
+          optionsHtml += `<button type="button" class="${cls}" onclick="answerQuizQuestion(${qIdx}, ${oIdx})"${disabledAttr}>${qObj.options[oIdx]}</button>`;
+        }
+
+        let feedbackCls = `quiz-feedback`;
+        let feedbackText = ``;
+        if (isAnswered) {
+          feedbackCls += isCorrect ? ` is-visible is-correct` : ` is-visible is-wrong`;
+          const prefix = isCorrect ? `إجابة صحيحة: ` : `إجابة غير موفقة: `;
+          feedbackText = prefix + qObj.explanation;
+        }
+
+        html += `
+          <div class="quiz-question-card">
+            <strong class="card-title">${qObj.question}</strong>
+            <div class="quiz-options">${optionsHtml}</div>
+            <div class="${feedbackCls}">${feedbackText}</div>
+          </div>
+        `;
+      }
+
+      container.innerHTML = html;
+      updateQuizScore();
+    }
+
+    function answerQuizQuestion(qIdx, oIdx) {
+      if (typeof quizAnswers[qIdx] === 'number') return;
+      quizAnswers[qIdx] = oIdx;
+      renderQuiz();
+    }
+
+    function updateQuizScore() {
+      let answeredCount = 0;
+      let score = 0;
+      for (let i = 0; i < quizQuestionsData.length; i++) {
+        if (typeof quizAnswers[i] === 'number') {
+          answeredCount++;
+          if (quizAnswers[i] === quizQuestionsData[i].correctIndex) {
+            score++;
+          }
+        }
+      }
+
+      const pill = document.getElementById('quiz-score-pill');
+      const title = document.getElementById('quiz-summary-title');
+      const desc = document.getElementById('quiz-summary-desc');
+
+      if (pill) pill.textContent = `النتيجة: ${score} من ${quizQuestionsData.length}`;
+
+      if (title && desc) {
+        if (answeredCount === 0) {
+          title.textContent = `أكمل الإجابة على الأسئلة السبعة للحصول على التقييم الكامل`;
+          desc.textContent = `يظهر التصحيح الفوري مع التوثيق من نص المحاضرة أسفل كل سؤال.`;
+        } else if (answeredCount < quizQuestionsData.length) {
+          title.textContent = `أجبت عن ${answeredCount} من أصل ${quizQuestionsData.length} أسئلة`;
+          desc.textContent = `الدرجة الحالية: ${score} إجابة صحيحة. واصل بقية الأسئلة.`;
+        } else {
+          title.textContent = `تم إكمال الاختبار — نتيجتك النهائية: ${score} من ${quizQuestionsData.length}`;
+          if (score >= 6) {
+            desc.textContent = `استيعاب متميز لمفاهيم المحاضرة وأصولها وتفاصيلها المنهجية.`;
+          } else if (score >= 4) {
+            desc.textContent = `استيعاب جيد، ويُستحسن مراجعة البطاقات والمطويات التي فاتتك تفاصيلها.`;
+          } else {
+            desc.textContent = `يُنصح بإعادة قراءة محاور المحاضرة والاطلاع على الشواهد والضوابط الأصولية ثم إعادة الاختبار.`;
+          }
+        }
+      }
+    }
+
+    function resetQuiz(btn) {
+      if (btn && btn.dataset.armed !== 'true') {
+        btn.dataset.armed = 'true';
+        btn.textContent = `اضغط مرة أخرى لتأكيد الإعادة`;
+        return;
+      }
+      if (btn) {
+        btn.dataset.armed = 'false';
+        btn.textContent = `إعادة الاختبار`;
+      }
+      quizAnswers = [];
+      renderQuiz();
+    }
+
+    /* =========================
+       10. Instant Search & Highlighting
+       ========================= */
+    function removeSearchHighlights() {
+      const marks = document.querySelectorAll('mark.search-hit');
+      marks.forEach(function (mark) {
+        const parent = mark.parentNode;
+        if (parent) {
+          parent.replaceChild(document.createTextNode(mark.textContent), mark);
+          parent.normalize();
+        }
+      });
+      searchMatches = [];
+      currentMatchIdx = -1;
+    }
+
+    function escapeRegex(str) {
+      return str.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    }
+
+    function handleSearchInput(rawQuery) {
+      removeSearchHighlights();
+
+      const query = rawQuery.trim();
+      const statusEl = document.getElementById('search-status');
+      const prevBtn = document.getElementById('search-prev-btn');
+      const nextBtn = document.getElementById('search-next-btn');
+
+      if (query.length < 2) {
+        if (statusEl) {
+          statusEl.textContent = query.length === 0
+            ? `أدخل عبارة للبحث في جميع أقسام المذكرة، وسيتم تظليل النتائج وفتح المطويات تلقائياً.`
+            : `أدخل حرفين على الأقل لبدء البحث الفوري.`;
+        }
+        if (prevBtn) prevBtn.disabled = true;
+        if (nextBtn) nextBtn.disabled = true;
+        return;
+      }
+
+      const contentRoot = document.getElementById('lecture-content');
+      if (!contentRoot) return;
+
+      const regex = new RegExp(escapeRegex(query), 'gi');
+      const walker = document.createTreeWalker(
+        contentRoot,
+        NodeFilter.SHOW_TEXT,
+        {
+          acceptNode: function (node) {
+            if (!node.nodeValue || !node.nodeValue.trim()) return NodeFilter.FILTER_REJECT;
+            const parent = node.parentElement;
+            if (!parent) return NodeFilter.FILTER_REJECT;
+            const tag = parent.tagName;
+            if (tag === 'SCRIPT' || tag === 'STYLE' || tag === 'INPUT' || tag === 'BUTTON' || parent.closest('.search-panel') || parent.closest('#section-quiz')) {
+              return NodeFilter.FILTER_REJECT;
+            }
+            return NodeFilter.FILTER_ACCEPT;
+          }
+        }
+      );
+
+      const textNodes = [];
+      let currentNode = walker.nextNode();
+      while (currentNode) {
+        textNodes.push(currentNode);
+        currentNode = walker.nextNode();
+      }
+
+      textNodes.forEach(function (textNode) {
+        const text = textNode.nodeValue;
+        regex.lastIndex = 0;
+        if (!regex.test(text)) return;
+
+        regex.lastIndex = 0;
+        const frag = document.createDocumentFragment();
+        let lastIndex = 0;
+        let match = regex.exec(text);
+
+        while (match !== null) {
+          if (match.index > lastIndex) {
+            frag.appendChild(document.createTextNode(text.slice(lastIndex, match.index)));
+          }
+          const mark = document.createElement('mark');
+          mark.className = 'search-hit';
+          mark.textContent = match[0];
+          frag.appendChild(mark);
+          searchMatches.push(mark);
+
+          lastIndex = regex.lastIndex;
+          match = regex.exec(text);
+        }
+
+        if (lastIndex < text.length) {
+          frag.appendChild(document.createTextNode(text.slice(lastIndex)));
+        }
+
+        if (textNode.parentNode) {
+          textNode.parentNode.replaceChild(frag, textNode);
+        }
+      });
+
+      if (searchMatches.length > 0) {
+        if (prevBtn) prevBtn.disabled = false;
+        if (nextBtn) nextBtn.disabled = false;
+        focusSearchMatch(0);
+      } else {
+        if (prevBtn) prevBtn.disabled = true;
+        if (nextBtn) nextBtn.disabled = true;
+        if (statusEl) statusEl.textContent = `لم يتم العثور على نتائج مطابقة لعبارة «${query}».`;
+      }
+    }
+
+    function focusSearchMatch(idx) {
+      if (searchMatches.length === 0) return;
+
+      searchMatches.forEach(function (m) { m.classList.remove('is-current'); });
+      currentMatchIdx = (idx + searchMatches.length) % searchMatches.length;
+
+      const target = searchMatches[currentMatchIdx];
+      target.classList.add('is-current');
+
+      /* Auto-open any hidden accordion or drawer containing the match */
+      const accItem = target.closest('.accordion-item');
+      if (accItem) {
+        accItem.classList.remove('is-hidden');
+        accItem.classList.add('is-open');
+        const trigger = accItem.querySelector('.accordion-trigger');
+        if (trigger) trigger.setAttribute('aria-expanded', 'true');
+      }
+      const drawer = target.closest('.detail-drawer');
+      if (drawer) {
+        drawer.classList.add('is-open');
+        const toggleBtn = drawer.previousElementSibling;
+        if (toggleBtn) toggleBtn.setAttribute('aria-expanded', 'true');
+      }
+
+      target.scrollIntoView({ behavior: 'smooth', block: 'center' });
+
+      const statusEl = document.getElementById('search-status');
+      if (statusEl) {
+        statusEl.textContent = `النتيجة ${currentMatchIdx + 1} من أصل ${searchMatches.length} مطابقة`;
+      }
+    }
+
+    function navigateSearchMatch(delta) {
+      if (searchMatches.length === 0) return;
+      focusSearchMatch(currentMatchIdx + delta);
+    }
+
+    function clearSearch() {
+      const input = document.getElementById('search-input');
+      if (input) input.value = ``;
+      removeSearchHighlights();
+      const prevBtn = document.getElementById('search-prev-btn');
+      const nextBtn = document.getElementById('search-next-btn');
+      const statusEl = document.getElementById('search-status');
+      if (prevBtn) prevBtn.disabled = true;
+      if (nextBtn) nextBtn.disabled = true;
+      if (statusEl) {
+        statusEl.textContent = `أدخل عبارة للبحث في جميع أقسام المذكرة، وسيتم تظليل النتائج وفتح المطويات تلقائياً.`;
+      }
+    }
+
+    /* =========================
+       11. Reading Progress & Scroll Reveal
+       ========================= */
+    function updateReadingProgress() {
+      const progressFill = document.getElementById('progress-fill');
+      if (!progressFill) return;
+
+      const docEl = document.documentElement;
+      const scrollTop = window.scrollY || docEl.scrollTop || 0;
+      const maxScroll = (docEl.scrollHeight - docEl.clientHeight) || 1;
+      const pct = Math.min(100, Math.max(0, (scrollTop / maxScroll) * 100));
+      progressFill.style.width = pct.toFixed(1) + '%';
+
+      /* Highlight active nav link */
+      const sections = document.querySelectorAll('.lecture-section');
+      let currentId = '';
+      sections.forEach(function (sec) {
+        const rect = sec.getBoundingClientRect();
+        if (rect.top <= 160) {
+          currentId = sec.id;
+        }
+      });
+
+      const navLinks = document.querySelectorAll('.nav-links a');
+      navLinks.forEach(function (link) {
+        if (link.getAttribute('data-nav') === currentId) {
+          link.classList.add('active-link');
+        } else {
+          link.classList.remove('active-link');
+        }
+      });
+    }
+
+    function initObservers() {
+      const revealEls = document.querySelectorAll('.reveal-on-scroll');
+      if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+          function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add('is-visible');
+                observer.unobserve(entry.target);
+              }
+            });
+          },
+          { threshold: 0.08 }
+        );
+        revealEls.forEach(function (el) { observer.observe(el); });
+      } else {
+        revealEls.forEach(function (el) { el.classList.add('is-visible'); });
+      }
+    }
+
+    /* =========================
+       12. Bootstrapping
+       ========================= */
+    window.addEventListener('scroll', updateReadingProgress, { passive: true });
+    document.addEventListener('DOMContentLoaded', function () {
+      renderFlashcard();
+      renderQuiz();
+      initObservers();
+      updateReadingProgress();
+    });
+  </script>
+</body>
+</html>
